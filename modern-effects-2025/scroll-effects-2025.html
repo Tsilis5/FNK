@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scroll Lab · Neo Effects Atlas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css"
+    />
+    <link rel="stylesheet" href="css/scroll-2025.css" />
+  </head>
+  <body>
+    <a href="index.html" class="back-link">← Back to Atlas</a>
+
+    <div class="scroll-indicator">
+      <svg viewBox="0 0 120 120">
+        <defs>
+          <linearGradient
+            id="indicatorGradient"
+            gradientUnits="userSpaceOnUse"
+            x1="10"
+            y1="10"
+            x2="110"
+            y2="110"
+          >
+            <stop offset="0" stop-color="#7877c6" />
+            <stop offset="1" stop-color="#4f46e5" />
+          </linearGradient>
+        </defs>
+        <circle class="track" cx="60" cy="60" r="54" />
+        <circle class="indicator" cx="60" cy="60" r="54" />
+      </svg>
+      <span class="indicator-label">0%</span>
+    </div>
+
+    <div id="scroll-container" data-scroll-container>
+      <section class="catalog" data-scroll-section>
+        <div class="catalog-meta" data-animate="fade">
+          <p class="catalog-eyebrow">Effect library</p>
+          <h2>Pick a scroll effect and jump straight to its live demo</h2>
+          <p>
+            Each tile links to a dedicated section further down this page, so
+            you can quickly review only the interactions you care about.
+          </p>
+        </div>
+        <div class="catalog-grid" data-animate="stagger">
+          <a class="catalog-card" href="#effect-infinite-marquee">
+            <span class="catalog-index">01</span>
+            <h3>Infinite marquee gradient</h3>
+            <p>
+              Looping marquee whose colours react to overall scroll progress.
+            </p>
+          </a>
+          <a class="catalog-card" href="#effect-pin-stage">
+            <span class="catalog-index">02</span>
+            <h3>Pin story stack</h3>
+            <p>
+              Sticky storytelling panels with smooth transitions between
+              chapters.
+            </p>
+          </a>
+          <a class="catalog-card" href="#effect-parallax-columns">
+            <span class="catalog-index">03</span>
+            <h3>Parallax column wall</h3>
+            <p>Multi-speed columns for instant depth in editorial layouts.</p>
+          </a>
+          <a class="catalog-card" href="#effect-gradient-reactor">
+            <span class="catalog-index">04</span>
+            <h3>Gradient reactor</h3>
+            <p>Scroll-driven hue morphing with ambient particles and glow.</p>
+          </a>
+          <a class="catalog-card" href="#effect-storyline">
+            <span class="catalog-index">05</span>
+            <h3>Cinematic storyline</h3>
+            <p>Sequential chapter cards with clip-path reveals and metrics.</p>
+          </a>
+          <a class="catalog-card" href="#effect-horizontal-scroll">
+            <span class="catalog-index">06</span>
+            <h3>Horizontal transport panels</h3>
+            <p>Vertical scroll that translates into a horizontal showcase.</p>
+          </a>
+          <a class="catalog-card" href="#effect-gradient-text">
+            <span class="catalog-index">07</span>
+            <h3>Gradient text reveal</h3>
+            <p>Scroll-triggered gradient mask revealing typography.</p>
+          </a>
+          <a class="catalog-card" href="#effect-circular-progress">
+            <span class="catalog-index">08</span>
+            <h3>Circular progress halo</h3>
+            <p>
+              Animated radial gauge that tracks reader progress through the
+              page.
+            </p>
+          </a>
+          <a class="catalog-card" href="#effect-counters">
+            <span class="catalog-index">09</span>
+            <h3>Metric counters</h3>
+            <p>
+              Count-up numerics activated when the metric enters the viewport.
+            </p>
+          </a>
+          <a class="catalog-card" href="#effect-parallax-image">
+            <span class="catalog-index">10</span>
+            <h3>Image parallax</h3>
+            <p>Hero image that moves and scales relative to scroll position.</p>
+          </a>
+          <a class="catalog-card" href="#effect-staggered-cards">
+            <span class="catalog-index">11</span>
+            <h3>Staggered reveal grid</h3>
+            <p>
+              Card grid that cascades upward with easing and stagger timing.
+            </p>
+          </a>
+          <a class="catalog-card" href="#effect-morphing-bg">
+            <span class="catalog-index">12</span>
+            <h3>Morphing background</h3>
+            <p>
+              Pinned gradient background that morphs colours with scene changes.
+            </p>
+          </a>
+        </div>
+      </section>
+      <section class="lab-hero" data-scroll-section>
+        <div
+          class="hero-media"
+          data-scroll
+          data-scroll-speed="0.6"
+          data-animate="fade"
+        >
+          <div class="media-glow"></div>
+          <div class="media-grid">
+            <span data-scroll data-scroll-speed="1.2"
+              >Scroll Triggered Brands</span
+            >
+            <span data-scroll data-scroll-speed="0.9"
+              >Immersive Case Stories</span
+            >
+            <span data-scroll data-scroll-speed="1.4"
+              >Luxury Digital Artifacts</span
+            >
+          </div>
+        </div>
+        <div class="hero-copy">
+          <p
+            class="lab-eyebrow"
+            data-scroll
+            data-scroll-speed="0.8"
+            data-animate="fade"
+          >
+            Locomotive Scroll + GSAP ScrollTrigger
+          </p>
+          <h1 class="lab-title" data-split>
+            Scroll Lab: orchestrated narratives with cinematic glide
+          </h1>
+          <p data-scroll data-scroll-speed="0.6" data-animate="fade">
+            Blend precision smooth-scrolling with ScrollTrigger timelines. Every
+            segment mirrors prize-winning case studies—pin reveals, parallax
+            cascades, and color-reactive progress halos.
+          </p>
+          <div
+            class="hero-tags"
+            data-scroll
+            data-scroll-speed="0.6"
+            data-animate="stagger"
+          >
+            <span>Pin storytelling</span>
+            <span>Reactive gradients</span>
+            <span>Depth parallax</span>
+            <span>Motion curves</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="effect-section full-height" id="effect-infinite-marquee">
+        <div class="effect-label">
+          Effect #1: Infinite Text Scroll + Gradient on Scroll
+        </div>
+        <div class="infinite-text-container">
+          <div class="infinite-text-track">
+            <span class="infinite-text-item">ARCHITECTURE</span>
+            <span class="infinite-text-item">DESIGN</span>
+            <span class="infinite-text-item">BUILD</span>
+            <span class="infinite-text-item">CREATE</span>
+            <span class="infinite-text-item">INNOVATE</span>
+            <span class="infinite-text-item">ARCHITECTURE</span>
+            <span class="infinite-text-item">DESIGN</span>
+            <span class="infinite-text-item">BUILD</span>
+            <span class="infinite-text-item">CREATE</span>
+            <span class="infinite-text-item">INNOVATE</span>
+          </div>
+        </div>
+        <p class="effect-note">
+          Scroll down — the gradient on each marquee item shifts with progress.
+        </p>
+      </section>
+
+      <section class="pin-stage" id="effect-pin-stage" data-scroll-section>
+        <div class="pin-wrapper">
+          <div class="pin-overlay"></div>
+          <div class="pin-panel" data-panel data-animate="panel">
+            <span class="panel-label">Effect 01</span>
+            <h2 class="panel-title" data-split>Immersive hero pin</h2>
+            <p>
+              Headlines latch to viewport while GSAP animates depth layers and
+              gradient washes—all while Locomotive keeps the scroll fingerprint
+              silky.
+            </p>
+          </div>
+          <div class="pin-panel" data-panel data-animate="panel">
+            <span class="panel-label">Effect 02</span>
+            <h2 class="panel-title" data-split>Timeline viewport stack</h2>
+            <p>
+              As you glide, cards rotate in 3D space with scroll-bound sync,
+              replicating the editorial sequences seen on Awwwards hero
+              launches.
+            </p>
+          </div>
+          <div class="pin-panel" data-panel data-animate="panel">
+            <span class="panel-label">Effect 03</span>
+            <h2 class="panel-title" data-split>Case study camera move</h2>
+            <p>
+              ScrollTrigger scrubs a faux camera move across layered
+              imagery—your deck instantly feels like a film-grade narrative.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="parallax-grid"
+        id="effect-parallax-columns"
+        data-scroll-section
+      >
+        <div class="parallax-title" data-animate="fade">
+          <span>Effect 04</span>
+          <h2 data-split>Parallax architecture columns</h2>
+          <p>
+            Layered editorial stack with varying speeds for instant depth
+            illusion.
+          </p>
+        </div>
+        <div class="parallax-columns">
+          <div
+            class="column"
+            data-scroll
+            data-scroll-speed="1.4"
+            data-animate="column"
+          >
+            <div class="parallax-card">
+              <h3>Agency Pitch</h3>
+              <p>Tall image reveals tied to scroll velocity.</p>
+            </div>
+            <div class="parallax-card">
+              <h3>Meta gradient</h3>
+              <p>Gradient modulates with easing curves.</p>
+            </div>
+          </div>
+          <div
+            class="column"
+            data-scroll
+            data-scroll-speed="0.6"
+            data-animate="column"
+          >
+            <div class="parallax-card">
+              <h3>Glass UI</h3>
+              <p>Frosted overlay lifts with magnetized fade.</p>
+            </div>
+            <div class="parallax-card">
+              <h3>Immersive copy</h3>
+              <p>Char-level reveals synced to scroll direction.</p>
+            </div>
+          </div>
+          <div
+            class="column"
+            data-scroll
+            data-scroll-speed="1"
+            data-animate="column"
+          >
+            <div class="parallax-card">
+              <h3>Depth shadow</h3>
+              <p>Soft drop shadows compress with ScrollTrigger.</p>
+            </div>
+            <div class="parallax-card">
+              <h3>Case lockup</h3>
+              <p>Carousel transitions scrubbed by VSYNC scroll.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="color-reactor"
+        id="effect-gradient-reactor"
+        data-scroll-section
+      >
+        <div class="reactor-header" data-animate="fade">
+          <span>Effect 05</span>
+          <h2 data-split>Gradient reactor background</h2>
+          <p>Scroll-driven hue morphing combined with ambient particles.</p>
+        </div>
+        <div class="reactor-canvas">
+          <div class="reactor-particle" data-scroll data-scroll-speed="2"></div>
+          <div
+            class="reactor-particle"
+            data-scroll
+            data-scroll-speed="-1.2"
+          ></div>
+          <div
+            class="reactor-particle"
+            data-scroll
+            data-scroll-speed="1.6"
+          ></div>
+          <div
+            class="reactor-particle"
+            data-scroll
+            data-scroll-speed="-2.4"
+          ></div>
+          <div class="reactor-shape"></div>
+          <div class="reactor-note" data-split>
+            Color orchestrations linked to ScrollTrigger progress—ideal for hero
+            transitions and immersive intermissions.
+          </div>
+        </div>
+      </section>
+
+      <section class="storyline" id="effect-storyline" data-scroll-section>
+        <div class="storyline-header" data-animate="fade">
+          <span>Effect 06</span>
+          <h2 data-split>Cinematic scroll narrative</h2>
+          <p>
+            Three-part story that scrubs copy, imagery, and UI chrome for
+            maximum storytelling impact.
+          </p>
+        </div>
+        <div class="storyline-track" data-storyline>
+          <article class="story-card" data-animate="card">
+            <span>Chapter 01</span>
+            <h3>Genesis launch</h3>
+            <p>
+              GSAP scrubs clip-path to reveal case imagery while Locomotive
+              preserves luxurious smoothness.
+            </p>
+          </article>
+          <article class="story-card" data-animate="card">
+            <span>Chapter 02</span>
+            <h3>Momentum build</h3>
+            <p>
+              Progress halos update in real-time, echoing the brand's kinetic
+              DNA.
+            </p>
+          </article>
+          <article class="story-card" data-animate="card">
+            <span>Chapter 03</span>
+            <h3>Impact metrics</h3>
+            <p>
+              Numbers count up with easing as cards glide into viewport—perfect
+              finale.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="effect-section full-height" id="effect-horizontal-scroll">
+        <div class="effect-label">
+          Effect #7: Horizontal Scroll (Vertical → Horizontal)
+        </div>
+        <div class="horizontal-scroll-wrapper">
+          <div class="horizontal-scroll-content">
+            <div
+              class="h-scroll-panel"
+              style="
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+              "
+            >
+              <h3>Panel 1</h3>
+              <p>Scroll down to move right →</p>
+            </div>
+            <div
+              class="h-scroll-panel"
+              style="
+                background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+              "
+            >
+              <h3>Panel 2</h3>
+              <p>Horizontal scroll effect</p>
+            </div>
+            <div
+              class="h-scroll-panel"
+              style="
+                background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+              "
+            >
+              <h3>Panel 3</h3>
+              <p>Smooth transition</p>
+            </div>
+            <div
+              class="h-scroll-panel"
+              style="
+                background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+              "
+            >
+              <h3>Panel 4</h3>
+              <p>Like a slideshow</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="effect-section full-height" id="effect-gradient-text">
+        <div class="effect-label">Effect #8: Gradient Text Reveal</div>
+        <div class="text-reveal-container">
+          <h2 class="gradient-reveal-text" data-scroll-reveal>
+            BUILD THE FUTURE
+          </h2>
+          <p class="gradient-reveal-sub" data-scroll-reveal>
+            Scroll to reveal with gradient effect
+          </p>
+        </div>
+      </section>
+
+      <section class="effect-section full-height" id="effect-circular-progress">
+        <div class="effect-label">Effect #9: Circular Scroll Indicator</div>
+        <div class="circular-progress-container">
+          <svg class="circular-progress" width="200" height="200">
+            <circle cx="100" cy="100" r="90"></circle>
+            <circle cx="100" cy="100" r="90" class="progress-ring"></circle>
+          </svg>
+          <div class="circular-text">
+            <span class="progress-percent">0%</span>
+            <p>Scroll Progress</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="effect-section full-height" id="effect-counters">
+        <div class="effect-label">Effect #10: Animated Counters on Scroll</div>
+        <div class="counter-grid">
+          <div class="counter-box" data-scroll-counter>
+            <div class="counter-value" data-target="150">0</div>
+            <div class="counter-label">Projects Completed</div>
+          </div>
+          <div class="counter-box" data-scroll-counter>
+            <div class="counter-value" data-target="500">0</div>
+            <div class="counter-label">Happy Clients</div>
+          </div>
+          <div class="counter-box" data-scroll-counter>
+            <div class="counter-value" data-target="25">0</div>
+            <div class="counter-label">Awards Won</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="effect-section full-height" id="effect-parallax-image">
+        <div class="effect-label">Effect #11: Image Parallax + Scale</div>
+        <div class="parallax-image-container">
+          <div
+            class="parallax-image"
+            style="
+              background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            "
+          >
+            <h3>Image scales & moves</h3>
+          </div>
+        </div>
+      </section>
+
+      <section class="effect-section full-height" id="effect-staggered-cards">
+        <div class="effect-label">Effect #12: Staggered Card Reveal</div>
+        <div class="stagger-cards" data-scroll-stagger>
+          <div class="stagger-card">Card 1</div>
+          <div class="stagger-card">Card 2</div>
+          <div class="stagger-card">Card 3</div>
+          <div class="stagger-card">Card 4</div>
+          <div class="stagger-card">Card 5</div>
+          <div class="stagger-card">Card 6</div>
+        </div>
+      </section>
+
+      <section
+        class="effect-section full-height morph-bg-section"
+        id="effect-morphing-bg"
+      >
+        <div class="effect-label">Effect #13: Morphing Gradient Background</div>
+        <div class="morph-content">
+          <h2>DYNAMIC BACKGROUND</h2>
+          <p>Background morphs as you scroll</p>
+        </div>
+      </section>
+
+      <section class="closing-call" data-scroll-section>
+        <div class="closing-inner" data-animate="fade">
+          <p class="closing-eyebrow">Ready-to-steal patterns</p>
+          <h2 data-split>
+            Blend Locomotive smooth scrolling with GSAP precision for every
+            pitch deck.
+          </h2>
+          <p>
+            All components are modular—extract sections or remix the animation
+            timelines to match your brand story.
+          </p>
+          <div class="closing-actions">
+            <a class="cta primary" href="text-effects-2025.html"
+              >Continue to Type Foundry</a
+            >
+            <a class="cta ghost" href="interactive-2025.html"
+              >Jump to Interaction Lab</a
+            >
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="js/scroll-2025.js"></script>
+  </body>
+</html>

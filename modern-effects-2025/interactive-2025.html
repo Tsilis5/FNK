@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interaction Lab · Neo Effects Atlas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/interactive-2025.css">
+</head>
+<body>
+    <a href="index.html" class="back-link">← Back to Atlas</a>
+
+    <div class="cursor-system" aria-hidden="true">
+        <div class="cursor-outer"></div>
+        <div class="cursor-inner"></div>
+    </div>
+
+    <main class="interaction-lab">
+        <header class="interaction-hero">
+            <div class="hero-copy">
+                <p class="hero-eyebrow" data-animate="fade">Micro-interactions · Cursor systems · Live feedback</p>
+                <h1 class="hero-title" data-split>Interaction Lab: tactile experiences & agency-grade kinetic UI</h1>
+                <p data-animate="fade">
+                    A curated playground of magnetic CTAs, ripple feedback, particle canvases, Bento depth, and accessibility-first toggles.
+                    Everything modular—lift the snippet, paste into your prototype, ship the wow.
+                </p>
+                <div class="hero-actions" data-animate="stagger">
+                    <a class="cta primary" href="scroll-effects-2025.html">← Scroll Lab</a>
+                    <a class="cta ghost" href="text-effects-2025.html">Type Foundry</a>
+                    <button class="cta ghost" type="button" data-toggle="cursor">Custom Cursor Toggle</button>
+                </div>
+            </div>
+            <div class="hero-playground" data-hero-playground>
+                <canvas class="hero-particles" width="420" height="420" aria-hidden="true"></canvas>
+                <div class="hero-magnetic">
+                    <button class="halo-btn" data-magnetic data-cursor="accent">Prototype Sprint</button>
+                    <button class="halo-btn ghost" data-magnetic data-cursor="accent">Pitch Deck</button>
+                </div>
+            </div>
+        </header>
+
+        <section class="catalog">
+            <div class="catalog-meta" data-animate="fade">
+                <p class="catalog-eyebrow">Effect library</p>
+                <h2>Select an interaction pattern to inspect</h2>
+                <p>Each tile jumps to the matching demo below so you can evaluate it in isolation.</p>
+            </div>
+            <div class="catalog-grid" data-animate="stagger">
+                <a class="catalog-card" href="#effect-magnetic">
+                    <span class="catalog-index">01</span>
+                    <h3>Magnetic CTAs</h3>
+                    <p>Luxury hover behaviour with attraction and easing.</p>
+                </a>
+                <a class="catalog-card" href="#effect-ripple">
+                    <span class="catalog-index">02</span>
+                    <h3>Ripple buttons</h3>
+                    <p>Press feedback with layered ripple + compression.</p>
+                </a>
+                <a class="catalog-card" href="#effect-toggles">
+                    <span class="catalog-index">03</span>
+                    <h3>Stateful toggles</h3>
+                    <p>Accessible toggles with focus rings and transitions.</p>
+                </a>
+                <a class="catalog-card" href="#effect-ai">
+                    <span class="catalog-index">04</span>
+                    <h3>AI suggestion chips</h3>
+                    <p>Tap-to-generate copy for AI assistant flows.</p>
+                </a>
+                <a class="catalog-card" href="#effect-metrics">
+                    <span class="catalog-index">05</span>
+                    <h3>Progress halos</h3>
+                    <p>Radial metrics that animate on view.</p>
+                </a>
+                <a class="catalog-card" href="#effect-skeleton">
+                    <span class="catalog-index">06</span>
+                    <h3>Skeleton shimmer</h3>
+                    <p>Placeholder cards with neon shimmer animation.</p>
+                </a>
+                <a class="catalog-card" href="#effect-depth-stage">
+                    <span class="catalog-index">07</span>
+                    <h3>Depth stage</h3>
+                    <p>Multi-depth Bento wall reacting to pointer velocity.</p>
+                </a>
+                <a class="catalog-card" href="#effect-cursor">
+                    <span class="catalog-index">08</span>
+                    <h3>Cursor variants</h3>
+                    <p>Adaptive cursor ecosystem with hover intents.</p>
+                </a>
+                <a class="catalog-card" href="#effect-utility">
+                    <span class="catalog-index">09</span>
+                    <h3>Utility toggles</h3>
+                    <p>Motion, contrast, and grain controls for accessibility.</p>
+                </a>
+            </div>
+        </section>
+
+        <section class="module-grid">
+            <article class="module-card" id="effect-magnetic" data-module="magnetic">
+                <div class="module-meta">
+                    <span class="module-index">01</span>
+                    <span class="module-tag">Magnetic CTA stack</span>
+                </div>
+                <p>Luxury-grade CTA hover behaviour with subtle attraction + GSAP easing. Inspired by Resn & Obys hero flows.</p>
+                <div class="magnetic-stack" data-magnetic-group>
+                    <button class="magnetic-btn" data-magnetic data-cursor="accent">Schedule Immersive Demo</button>
+                    <button class="magnetic-btn outline" data-magnetic data-cursor="accent">Download Motion Spec</button>
+                </div>
+            </article>
+
+            <article class="module-card" id="effect-ripple" data-module="ripple">
+                <div class="module-meta">
+                    <span class="module-index">02</span>
+                    <span class="module-tag">Ripple + haptic press</span>
+                </div>
+                <p>Layered ripple feedback, press-down compression, and release rebound for on-brand tap experiences.</p>
+                <div class="ripple-stack">
+                    <button class="ripple-btn" data-ripple data-pressable data-cursor="accent">Tap to Record</button>
+                    <button class="ripple-btn soft" data-ripple data-pressable data-cursor="accent">Start Workshop</button>
+                </div>
+            </article>
+
+            <article class="module-card" id="effect-toggles" data-module="toggles">
+                <div class="module-meta">
+                    <span class="module-index">03</span>
+                    <span class="module-tag">Stateful toggles</span>
+                </div>
+                <p>Dual-state sliders and icon toggles with audible focus rings and smooth transitions.</p>
+                <div class="toggle-stack">
+                    <button class="toggle" type="button" data-toggle-switch data-cursor="accent">
+                        <span class="toggle-label">Live Mode</span>
+                        <span class="toggle-knob"></span>
+                    </button>
+                    <button class="toggle ghost" type="button" data-toggle-switch data-cursor="accent">
+                        <span class="toggle-label">Calm Mode</span>
+                        <span class="toggle-knob"></span>
+                    </button>
+                </div>
+            </article>
+
+            <article class="module-card" id="effect-ai" data-module="messaging">
+                <div class="module-meta">
+                    <span class="module-index">04</span>
+                    <span class="module-tag">AI response chips</span>
+                </div>
+                <p>AI-generated suggestion chips inspired by digital products from Active Theory & makemepulse.</p>
+                <div class="ai-suggestions">
+                    <button type="button" class="chip" data-ai-chip data-cursor="accent">Generate hero copy</button>
+                    <button type="button" class="chip" data-ai-chip data-cursor="accent">Suggest motion curve</button>
+                    <button type="button" class="chip" data-ai-chip data-cursor="accent">Draft voice-over</button>
+                </div>
+                <div class="ai-output" data-ai-output>Tap a chip to fabricate copy on the fly.</div>
+            </article>
+
+            <article class="module-card" id="effect-metrics" data-module="metrics">
+                <div class="module-meta">
+                    <span class="module-index">05</span>
+                    <span class="module-tag">Real-time metrics</span>
+                </div>
+                <p>Radial progress halos that animate on view. Perfect for case study results and KPI callouts.</p>
+                <div class="radial-grid">
+                    <div class="radial" data-progress-ring="84">
+                        <svg viewBox="0 0 120 120" aria-hidden="true">
+                            <circle cx="60" cy="60" r="52"></circle>
+                            <circle cx="60" cy="60" r="52" class="progress"></circle>
+                        </svg>
+                        <span class="radial-value">84%</span>
+                        <p>Conversion Uplift</p>
+                    </div>
+                    <div class="radial" data-progress-ring="61">
+                        <svg viewBox="0 0 120 120" aria-hidden="true">
+                            <circle cx="60" cy="60" r="52"></circle>
+                            <circle cx="60" cy="60" r="52" class="progress"></circle>
+                        </svg>
+                        <span class="radial-value">61%</span>
+                        <p>Scroll Depth</p>
+                    </div>
+                </div>
+            </article>
+
+            <article class="module-card" id="effect-skeleton" data-module="loader">
+                <div class="module-meta">
+                    <span class="module-index">06</span>
+                    <span class="module-tag">Skeleton shimmer</span>
+                </div>
+                <p>Ultra-clean skeleton loaders with neon shimmer for product previews and case study galleries.</p>
+                <div class="skeleton-set">
+                    <div class="skeleton-card">
+                        <div class="skeleton-thumb"></div>
+                        <div class="skeleton-line"></div>
+                        <div class="skeleton-line short"></div>
+                    </div>
+                    <div class="skeleton-card">
+                        <div class="skeleton-thumb"></div>
+                        <div class="skeleton-line"></div>
+                        <div class="skeleton-line short"></div>
+                    </div>
+                </div>
+            </article>
+        </section>
+
+        <section class="depth-stage" id="effect-depth-stage" data-depth-stage>
+            <div class="depth-meta">
+                <span>Immersive wall</span>
+                <h2 data-split>Layered Bento depth with pointer parallax</h2>
+                <p>Hover to orbit the wall—each tile responds to pointer velocity, mimicking immersive case study scrollytelling.</p>
+            </div>
+            <div class="depth-grid">
+                <div class="depth-card large" data-depth-card data-depth="12">
+                    <h3>Immersive case films</h3>
+                    <p>Swipe to explore multi-scene experiences.</p>
+                </div>
+                <div class="depth-card tall" data-depth-card data-depth="18">
+                    <h3>Realtime data wall</h3>
+                    <p>Live metrics blended with motion.</p>
+                </div>
+                <div class="depth-card" data-depth-card data-depth="8">
+                    <h3>Spatial audio pods</h3>
+                </div>
+                <div class="depth-card wide" data-depth-card data-depth="16">
+                    <h3>XR showroom</h3>
+                    <p>Hybrid AR/VR launch spaces.</p>
+                </div>
+                <div class="depth-card" data-depth-card data-depth="6">
+                    <h3>Voice UX</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="cursor-playground" id="effect-cursor" data-cursor-lab>
+            <div class="cursor-meta">
+                <span>Cursor ecosystem</span>
+                <h2 data-split>Adaptive cursor variants & hover intents</h2>
+                <p>Custom cursor transforms for tactile feedback. Hover chips to see accent, text, or ghost variants.</p>
+            </div>
+            <div class="cursor-variants">
+                <button type="button" class="cursor-chip" data-cursor-variant="accent">Accent</button>
+                <button type="button" class="cursor-chip" data-cursor-variant="ghost">Ghost</button>
+                <button type="button" class="cursor-chip" data-cursor-variant="text">Text select</button>
+                <button type="button" class="cursor-chip" data-cursor-variant="remove">Default</button>
+            </div>
+        </section>
+
+        <section class="utility-toggles" id="effect-utility">
+            <div class="utility-meta">
+                <span>Accessibility & sustainability</span>
+                <h2 data-split>Toggle motion, contrast, and grain overlays on demand</h2>
+                <p>Best-in-class websites give users control. Wire these toggles straight into your production builds.</p>
+            </div>
+            <div class="utility-controls">
+                <button type="button" class="utility-btn" data-utility="motion" aria-pressed="false">Reduce Motion</button>
+                <button type="button" class="utility-btn" data-utility="contrast" aria-pressed="false">High Contrast</button>
+                <button type="button" class="utility-btn" data-utility="grain" aria-pressed="false">Ambient Grain</button>
+            </div>
+            <div class="utility-footnote">
+                <p>All toggles persist for the session and update CSS custom properties across modules.</p>
+            </div>
+        </section>
+
+        <section class="interaction-footer">
+            <p class="footer-eyebrow">Ready to deploy</p>
+            <h2 data-split>Blend micro-interactions, cursor choreography, and tactical toggles for your next award submission.</h2>
+            <p>Every component is modular. Copy the markup, include `interactive-2025.js`, and tailor the palettes to your brand.</p>
+            <div class="footer-actions">
+                <a class="cta primary" href="scroll-effects-2025.html">Revisit Scroll Lab</a>
+                <a class="cta ghost" href="index.html">Back to Atlas</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="js/interactive-2025.js"></script>
+</body>
+</html>

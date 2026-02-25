@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Effects Catalog - Choose Your Favorites</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css">
+    <link rel="stylesheet" href="css/all-effects.css">
+</head>
+<body>
+    <a href="index.html" class="back-link">← Back to Main Menu</a>
+
+    <div class="scroll-progress">
+        <div class="scroll-progress-bar"></div>
+    </div>
+
+    <div id="scroll-container" data-scroll-container>
+        <!-- INTRO SECTION -->
+        <section class="intro-section" data-scroll-section>
+            <h1 data-split>All Effects Catalog</h1>
+            <p class="intro-subtitle">Scroll through all effects - Each numbered for easy selection</p>
+            <div class="intro-stats">
+                <div class="stat-box">
+                    <span class="stat-number">40+</span>
+                    <span class="stat-label">Total Effects</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">3</span>
+                    <span class="stat-label">Categories</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Working</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SCROLL EFFECTS CATEGORY -->
+        <section class="category-header" data-scroll-section>
+            <div class="category-badge">Category A</div>
+            <h2>SCROLL EFFECTS</h2>
+            <p>Locomotive Scroll + GSAP ScrollTrigger</p>
+        </section>
+
+        <!-- EFFECT #1: Infinite Text Scroll + Gradient -->
+        <section class="effect-block" id="effect-1" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#1</span>
+                <h3>Infinite Text Scroll + Gradient on Scroll</h3>
+            </div>
+            <div class="infinite-text-container">
+                <div class="infinite-text-track">
+                    <span class="infinite-text-item">ARCHITECTURE</span>
+                    <span class="infinite-text-item">DESIGN</span>
+                    <span class="infinite-text-item">BUILD</span>
+                    <span class="infinite-text-item">CREATE</span>
+                    <span class="infinite-text-item">INNOVATE</span>
+                    <span class="infinite-text-item">ARCHITECTURE</span>
+                    <span class="infinite-text-item">DESIGN</span>
+                    <span class="infinite-text-item">BUILD</span>
+                </div>
+            </div>
+            <p class="effect-description">Infinite horizontal marquee with scroll-reactive gradient color changes</p>
+        </section>
+
+        <!-- EFFECT #2: Pin Story Stack -->
+        <section class="effect-block pin-section" id="effect-2" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#2</span>
+                <h3>Pin Story Stack (3 Panels)</h3>
+            </div>
+            <div class="pin-wrapper">
+                <div class="pin-overlay"></div>
+                <div class="pin-panel" data-panel>
+                    <span class="panel-label">Panel 1</span>
+                    <h2 class="panel-title" data-split>First Story</h2>
+                    <p>This panel stays pinned while you scroll through all three stories.</p>
+                </div>
+                <div class="pin-panel" data-panel>
+                    <span class="panel-label">Panel 2</span>
+                    <h2 class="panel-title" data-split>Second Story</h2>
+                    <p>Smooth transitions between panels as you scroll.</p>
+                </div>
+                <div class="pin-panel" data-panel>
+                    <span class="panel-label">Panel 3</span>
+                    <h2 class="panel-title" data-split>Third Story</h2>
+                    <p>Perfect for storytelling and case studies.</p>
+                </div>
+            </div>
+            <p class="effect-description">Sticky storytelling panels with smooth transitions</p>
+        </section>
+
+        <!-- EFFECT #3: Parallax Columns -->
+        <section class="effect-block" id="effect-3" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#3</span>
+                <h3>Parallax Column Wall (3 Speeds)</h3>
+            </div>
+            <div class="parallax-columns">
+                <div class="column" data-scroll data-scroll-speed="1.4">
+                    <div class="parallax-card">
+                        <h4>Fast Column</h4>
+                        <p>Speed: 1.4x</p>
+                    </div>
+                    <div class="parallax-card">
+                        <h4>Fast Card 2</h4>
+                        <p>Scrolls faster</p>
+                    </div>
+                </div>
+                <div class="column" data-scroll data-scroll-speed="0.6">
+                    <div class="parallax-card">
+                        <h4>Slow Column</h4>
+                        <p>Speed: 0.6x</p>
+                    </div>
+                    <div class="parallax-card">
+                        <h4>Slow Card 2</h4>
+                        <p>Scrolls slower</p>
+                    </div>
+                </div>
+                <div class="column" data-scroll data-scroll-speed="1">
+                    <div class="parallax-card">
+                        <h4>Normal Column</h4>
+                        <p>Speed: 1.0x</p>
+                    </div>
+                    <div class="parallax-card">
+                        <h4>Normal Card 2</h4>
+                        <p>Normal speed</p>
+                    </div>
+                </div>
+            </div>
+            <p class="effect-description">Multi-speed columns creating depth illusion</p>
+        </section>
+
+        <!-- EFFECT #4: Gradient Reactor -->
+        <section class="effect-block color-reactor" id="effect-4" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#4</span>
+                <h3>Gradient Reactor Background</h3>
+            </div>
+            <div class="reactor-canvas">
+                <div class="reactor-particle" data-scroll data-scroll-speed="2"></div>
+                <div class="reactor-particle" data-scroll data-scroll-speed="-1.2"></div>
+                <div class="reactor-particle" data-scroll data-scroll-speed="1.6"></div>
+                <div class="reactor-particle" data-scroll data-scroll-speed="-2.4"></div>
+                <div class="reactor-shape"></div>
+            </div>
+            <p class="effect-description">Scroll-driven hue morphing with ambient particles</p>
+        </section>
+
+        <!-- EFFECT #5: Horizontal Scroll -->
+        <section class="effect-block full-height" id="effect-5" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#5</span>
+                <h3>Horizontal Transport Panels</h3>
+            </div>
+            <div class="horizontal-scroll-wrapper">
+                <div class="horizontal-scroll-content">
+                    <div class="h-scroll-panel" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <h3>Panel 1</h3>
+                        <p>Scroll down to move right →</p>
+                    </div>
+                    <div class="h-scroll-panel" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <h3>Panel 2</h3>
+                        <p>Vertical scroll = horizontal movement</p>
+                    </div>
+                    <div class="h-scroll-panel" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <h3>Panel 3</h3>
+                        <p>Smooth transition</p>
+                    </div>
+                    <div class="h-scroll-panel" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <h3>Panel 4</h3>
+                        <p>Like a slideshow</p>
+                    </div>
+                </div>
+            </div>
+            <p class="effect-description">Vertical scroll translated into horizontal showcase</p>
+        </section>
+
+        <!-- EFFECT #6: Gradient Text Reveal -->
+        <section class="effect-block" id="effect-6" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#6</span>
+                <h3>Gradient Text Reveal</h3>
+            </div>
+            <div class="text-reveal-container">
+                <h2 class="gradient-reveal-text" data-scroll-reveal>BUILD THE FUTURE</h2>
+                <p class="gradient-reveal-sub" data-scroll-reveal>Scroll to reveal with gradient effect</p>
+            </div>
+            <p class="effect-description">Scroll-triggered gradient mask revealing typography</p>
+        </section>
+
+        <!-- EFFECT #7: Circular Progress -->
+        <section class="effect-block" id="effect-7" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#7</span>
+                <h3>Circular Progress Halo</h3>
+            </div>
+            <div class="circular-progress-container">
+                <svg class="circular-progress" width="200" height="200">
+                    <defs>
+                        <linearGradient id="progressGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#7877c6"/>
+                            <stop offset="100%" stop-color="#4f46e5"/>
+                        </linearGradient>
+                    </defs>
+                    <circle cx="100" cy="100" r="90"></circle>
+                    <circle cx="100" cy="100" r="90" class="progress-ring"></circle>
+                </svg>
+                <div class="circular-text">
+                    <span class="progress-percent">0%</span>
+                    <p>Section Progress</p>
+                </div>
+            </div>
+            <p class="effect-description">Animated radial gauge tracking section scroll progress</p>
+        </section>
+
+        <!-- EFFECT #8: Metric Counters -->
+        <section class="effect-block" id="effect-8" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#8</span>
+                <h3>Metric Counters (Count Up)</h3>
+            </div>
+            <div class="counter-grid">
+                <div class="counter-box" data-scroll-counter>
+                    <div class="counter-value" data-target="150">0</div>
+                    <div class="counter-label">Projects Completed</div>
+                </div>
+                <div class="counter-box" data-scroll-counter>
+                    <div class="counter-value" data-target="500">0</div>
+                    <div class="counter-label">Happy Clients</div>
+                </div>
+                <div class="counter-box" data-scroll-counter>
+                    <div class="counter-value" data-target="25">0</div>
+                    <div class="counter-label">Awards Won</div>
+                </div>
+            </div>
+            <p class="effect-description">Count-up numerics activated on viewport entry</p>
+        </section>
+
+        <!-- EFFECT #9: Image Parallax -->
+        <section class="effect-block" id="effect-9" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#9</span>
+                <h3>Image Parallax + Scale</h3>
+            </div>
+            <div class="parallax-image-container">
+                <div class="parallax-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <h3>Parallax Image</h3>
+                </div>
+            </div>
+            <p class="effect-description">Hero image that moves and scales relative to scroll</p>
+        </section>
+
+        <!-- EFFECT #10: Staggered Cards -->
+        <section class="effect-block" id="effect-10" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#10</span>
+                <h3>Staggered Reveal Grid</h3>
+            </div>
+            <div class="stagger-cards" data-scroll-stagger>
+                <div class="stagger-card">Card 1</div>
+                <div class="stagger-card">Card 2</div>
+                <div class="stagger-card">Card 3</div>
+                <div class="stagger-card">Card 4</div>
+                <div class="stagger-card">Card 5</div>
+                <div class="stagger-card">Card 6</div>
+            </div>
+            <p class="effect-description">Card grid cascading upward with stagger timing</p>
+        </section>
+
+        <!-- EFFECT #11: Morphing Background -->
+        <section class="effect-block morph-bg-section" id="effect-11" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#11</span>
+                <h3>Morphing Background</h3>
+            </div>
+            <div class="morph-content">
+                <h2>DYNAMIC COLORS</h2>
+                <p>Background hue morphs as you scroll through this section</p>
+            </div>
+            <p class="effect-description">Pinned gradient background morphing colors with scroll</p>
+        </section>
+
+        <!-- TEXT EFFECTS CATEGORY -->
+        <section class="category-header" data-scroll-section>
+            <div class="category-badge">Category B</div>
+            <h2>TEXT EFFECTS</h2>
+            <p>SplitType + GSAP Character Animations</p>
+        </section>
+
+        <!-- EFFECT #12: Char by Char -->
+        <section class="effect-block" id="effect-12" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#12</span>
+                <h3>Character by Character Animation</h3>
+            </div>
+            <div class="text-effect-demo">
+                <h2 class="char-anim">ARCHITECTURE DESIGN</h2>
+            </div>
+            <p class="effect-description">Each character animates in sequence</p>
+        </section>
+
+        <!-- EFFECT #13: Word by Word -->
+        <section class="effect-block" id="effect-13" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#13</span>
+                <h3>Word by Word Reveal</h3>
+            </div>
+            <div class="text-effect-demo">
+                <h2 class="word-anim">Build the future with modern design</h2>
+            </div>
+            <p class="effect-description">Words reveal one by one with stagger</p>
+        </section>
+
+        <!-- EFFECT #14: Line by Line -->
+        <section class="effect-block" id="effect-14" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#14</span>
+                <h3>Line by Line Slide</h3>
+            </div>
+            <div class="text-effect-demo">
+                <div class="line-container">
+                    <h2 class="line-anim">Creating spaces<br>that inspire<br>and innovate</h2>
+                </div>
+            </div>
+            <p class="effect-description">Lines slide in from the left sequentially</p>
+        </section>
+
+        <!-- EFFECT #15: Rotate Chars -->
+        <section class="effect-block" id="effect-15" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#15</span>
+                <h3>Character Rotate Stagger</h3>
+            </div>
+            <div class="text-effect-demo">
+                <h2 class="rotate-chars">INNOVATIVE</h2>
+            </div>
+            <p class="effect-description">Characters rotate 180° as they appear</p>
+        </section>
+
+        <!-- EFFECT #16: Wave Animation -->
+        <section class="effect-block" id="effect-16" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#16</span>
+                <h3>Wave Text Animation</h3>
+            </div>
+            <div class="text-effect-demo">
+                <h2 class="wave-anim">CREATIVE SOLUTIONS</h2>
+            </div>
+            <p class="effect-description">Characters follow a wave motion pattern</p>
+        </section>
+
+        <!-- EFFECT #17: Split from Center -->
+        <section class="effect-block" id="effect-17" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#17</span>
+                <h3>Split Reveal from Center</h3>
+            </div>
+            <div class="text-effect-demo">
+                <h2 class="split-center">DESIGN</h2>
+            </div>
+            <p class="effect-description">Characters split outward from center</p>
+        </section>
+
+        <!-- EFFECT #18: Blur to Clear -->
+        <section class="effect-block" id="effect-18" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#18</span>
+                <h3>Blur to Clear Effect</h3>
+            </div>
+            <div class="text-effect-demo">
+                <h2 class="blur-chars">MODERN ARCHITECTURE</h2>
+            </div>
+            <p class="effect-description">Characters fade from blurred to sharp</p>
+        </section>
+
+        <!-- EFFECT #19: Scale Chars -->
+        <section class="effect-block" id="effect-19" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#19</span>
+                <h3>Scale Character Animation</h3>
+            </div>
+            <div class="text-effect-demo">
+                <h2 class="scale-chars">POWERFUL</h2>
+            </div>
+            <p class="effect-description">Characters scale from 0 to 100%</p>
+        </section>
+
+        <!-- EFFECT #20: Color Shift -->
+        <section class="effect-block" id="effect-20" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#20</span>
+                <h3>Color Gradient Shift</h3>
+            </div>
+            <div class="text-effect-demo">
+                <h2 class="color-shift">COLORFUL TEXT EFFECTS</h2>
+            </div>
+            <p class="effect-description">Each character cycles through gradient colors</p>
+        </section>
+
+        <!-- EFFECT #21: 3D Perspective -->
+        <section class="effect-block" id="effect-21" data-scroll-section>
+            <div class="effect-header">
+                <span class="effect-number">#21</span>
+                <h3>3D Perspective Characters</h3>
+            </div>
+            <div class="text-effect-demo">
+                <div class="perspective-container">
+                    <h2 class="perspective-text">3D DEPTH</h2>
+                </div>
+            </div>
+            <p class="effect-description">Characters rotate in 3D space (rotateY)</p>
+        </section>
+
+        <!-- FINAL SECTION -->
+        <section class="final-section" data-scroll-section>
+            <h2>Choose Your Effects</h2>
+            <p>Scroll back through and note the numbers (#1, #2, etc.) of effects you want to use</p>
+            <div class="final-actions">
+                <a href="index.html" class="cta-btn primary">Back to Main Menu</a>
+            </div>
+        </section>
+    </div>
+
+    <!-- Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+    <script src="https://unpkg.com/split-type"></script>
+    <script src="js/all-effects.js"></script>
+</body>
+</html>

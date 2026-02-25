@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app:*)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(npm install:*)",
+      "Bash(start index.html)",
+      "Bash(start text-effects-2025.html)",
+      "Bash(dir:*)",
+      "Bash(cssinteractive-2025.css)",
+      "Bash(jsinteractive-2025.js)",
+      "Bash(start interactive-2025.html)",
+      "Bash(start gsap-effects.html)",
+      "Bash(start:*)",
+      "Bash(start splittype-text.html)",
+      "Bash(if not exist woo-print-extra-toppings mkdir woo-print-extra-toppings)",
+      "Bash(copy:*)",
+      "Bash(powershell -command:*)",
+      "Bash(nul)",
+      "Bash(findstr:*)",
+      "Bash(powershell Compress-Archive:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

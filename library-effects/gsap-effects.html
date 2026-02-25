@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GSAP Effects</title>
+    <link rel="stylesheet" href="css/gsap-effects.css">
+</head>
+<body>
+    <a href="index.html" class="back-btn">← Back</a>
+
+    <div class="intro">
+        <h1>GSAP Effects</h1>
+        <p>Advanced animations with GreenSock Animation Platform</p>
+    </div>
+
+    <!-- GSAP Effect 1: Stagger Animation -->
+    <section class="effect-section">
+        <div class="label">GSAP #1: Stagger Cards Animation</div>
+        <div class="stagger-grid">
+            <div class="stagger-card">Card 1</div>
+            <div class="stagger-card">Card 2</div>
+            <div class="stagger-card">Card 3</div>
+            <div class="stagger-card">Card 4</div>
+            <div class="stagger-card">Card 5</div>
+            <div class="stagger-card">Card 6</div>
+        </div>
+    </section>
+
+    <!-- GSAP Effect 2: Pin/Scrub Animation -->
+    <section class="effect-section pin-section">
+        <div class="label">GSAP #2: Pin & Scrub (Element Follows Scroll)</div>
+        <div class="pin-container">
+            <div class="pin-text">
+                <h2>SCROLL</h2>
+                <p>This element is pinned while you scroll</p>
+            </div>
+            <div class="pin-visual"></div>
+        </div>
+    </section>
+
+    <!-- GSAP Effect 3: Timeline Animation -->
+    <section class="effect-section">
+        <div class="label">GSAP #3: Complex Timeline Sequence</div>
+        <div class="timeline-container">
+            <div class="timeline-box box-1"></div>
+            <div class="timeline-box box-2"></div>
+            <div class="timeline-box box-3"></div>
+            <div class="timeline-box box-4"></div>
+        </div>
+        <button class="play-timeline">Play Timeline</button>
+    </section>
+
+    <!-- GSAP Effect 4: Morphing SVG -->
+    <section class="effect-section">
+        <div class="label">GSAP #4: SVG Morph Animation</div>
+        <div class="svg-morph-container">
+            <svg width="300" height="300" viewBox="0 0 300 300">
+                <path class="morph-path" d="M150,50 L250,150 L150,250 L50,150 Z" fill="#7877c6"/>
+            </svg>
+            <button class="morph-btn">Morph Shape</button>
+        </div>
+    </section>
+
+    <!-- GSAP Effect 5: Parallax Layers -->
+    <section class="effect-section parallax-section">
+        <div class="label">GSAP #5: Multi-Layer Parallax</div>
+        <div class="parallax-container">
+            <div class="parallax-layer layer-1">Layer 1</div>
+            <div class="parallax-layer layer-2">Layer 2</div>
+            <div class="parallax-layer layer-3">Layer 3</div>
+            <h2 class="parallax-text">PARALLAX DEPTH</h2>
+        </div>
+    </section>
+
+    <!-- GSAP Effect 6: Counter Animation -->
+    <section class="effect-section">
+        <div class="label">GSAP #6: Smooth Number Counter</div>
+        <div class="counter-container">
+            <div class="counter-box">
+                <div class="counter-number">0</div>
+                <p>Projects</p>
+            </div>
+            <div class="counter-box">
+                <div class="counter-number">0</div>
+                <p>Clients</p>
+            </div>
+            <div class="counter-box">
+                <div class="counter-number">0</div>
+                <p>Awards</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- GSAP Effect 7: Text Scramble -->
+    <section class="effect-section">
+        <div class="label">GSAP #7: Text Scramble/Decode Effect</div>
+        <div class="scramble-container">
+            <h2 class="scramble-text">ARCHITECTURE</h2>
+            <button class="scramble-btn">Scramble</button>
+        </div>
+    </section>
+
+    <!-- GSAP Effect 8: Path Drawing -->
+    <section class="effect-section">
+        <div class="label">GSAP #8: SVG Path Drawing</div>
+        <div class="path-container">
+            <svg width="400" height="200" viewBox="0 0 400 200">
+                <path class="draw-path" d="M10,100 Q100,20 200,100 T390,100"
+                      stroke="#7877c6" stroke-width="4" fill="none"/>
+            </svg>
+        </div>
+    </section>
+
+    <div class="end-section">
+        <h2>🚀 GSAP is Powerful!</h2>
+        <p>Industry-standard animation library</p>
+        <a href="index.html" class="btn-back">← Back to Menu</a>
+    </div>
+
+    <!-- GSAP Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="js/gsap-effects.js"></script>
+</body>
+</html>

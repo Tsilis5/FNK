@@ -1,0 +1,731 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #0f0f1e;
+    color: white;
+    overflow-x: hidden;
+}
+
+.back-btn {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    z-index: 1000;
+    padding: 12px 24px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 50px;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: translateX(-5px);
+}
+
+.page-title {
+    text-align: center;
+    padding: 100px 20px 50px;
+}
+
+.page-title h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.page-title p {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 18px;
+}
+
+.effect-demo {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 20px;
+    position: relative;
+}
+
+.effect-label {
+    position: absolute;
+    top: 40px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 12px 32px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 18px;
+    box-shadow: 0 4px 20px rgba(102, 126, 234, 0.4);
+    text-align: center;
+}
+
+/* ===================================
+   Effect 1: Typing Animation
+   =================================== */
+
+.typing-container {
+    max-width: 900px;
+}
+
+.typing-text {
+    font-size: 48px;
+    border-right: 4px solid #667eea;
+    padding-right: 10px;
+    white-space: nowrap;
+    overflow: hidden;
+    animation: blink 0.7s step-end infinite;
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+/* ===================================
+   Effect 2: Letter by Letter Fade
+   =================================== */
+
+.letter-fade-container {
+    text-align: center;
+}
+
+.letter-fade {
+    font-size: 72px;
+    font-weight: 800;
+    letter-spacing: 8px;
+}
+
+.letter-fade span {
+    display: inline-block;
+    opacity: 0;
+    transform: translateY(20px);
+}
+
+.letter-fade.visible span {
+    animation: letterFadeIn 0.5s forwards;
+}
+
+.letter-fade-sub {
+    margin-top: 20px;
+    font-size: 20px;
+    color: rgba(255, 255, 255, 0.7);
+    opacity: 0;
+}
+
+.letter-fade-sub.visible {
+    animation: fadeIn 1s forwards 1.5s;
+}
+
+@keyframes letterFadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+/* ===================================
+   Effect 3: Wave Animation
+   =================================== */
+
+.wave-container {
+    perspective: 1000px;
+}
+
+.wave-text {
+    font-size: 72px;
+    font-weight: 800;
+    letter-spacing: 5px;
+}
+
+.wave-text span {
+    display: inline-block;
+    animation: wave 1.5s ease-in-out infinite;
+}
+
+@keyframes wave {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+/* ===================================
+   Effect 4: Glitch Effect
+   =================================== */
+
+.glitch-container {
+    text-align: center;
+}
+
+.glitch {
+    font-size: 80px;
+    font-weight: 900;
+    position: relative;
+    color: white;
+    letter-spacing: 3px;
+}
+
+.glitch::before,
+.glitch::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.glitch::before {
+    left: 2px;
+    text-shadow: -2px 0 #ff00de;
+    clip: rect(24px, 550px, 90px, 0);
+    animation: glitch-anim 3s infinite linear alternate-reverse;
+}
+
+.glitch::after {
+    left: -2px;
+    text-shadow: -2px 0 #00fff9;
+    clip: rect(85px, 550px, 140px, 0);
+    animation: glitch-anim 2s infinite linear alternate-reverse;
+}
+
+.glitch:hover::before {
+    animation: glitch-anim 0.3s infinite linear alternate-reverse;
+}
+
+.glitch:hover::after {
+    animation: glitch-anim 0.2s infinite linear alternate-reverse;
+}
+
+@keyframes glitch-anim {
+    0% {
+        clip: rect(random(100) + px, 9999px, random(100) + px, 0);
+    }
+    5% {
+        clip: rect(random(100) + px, 9999px, random(100) + px, 0);
+    }
+    10% {
+        clip: rect(random(100) + px, 9999px, random(100) + px, 0);
+    }
+    /* Add more steps for variety */
+    100% {
+        clip: rect(random(100) + px, 9999px, random(100) + px, 0);
+    }
+}
+
+.glitch-container p {
+    margin-top: 20px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* ===================================
+   Effect 5: 3D Layered Text
+   =================================== */
+
+.text-3d-container {
+    perspective: 1000px;
+}
+
+.text-3d {
+    font-size: 100px;
+    font-weight: 900;
+    color: #667eea;
+    text-shadow:
+        1px 1px 0 #764ba2,
+        2px 2px 0 #764ba2,
+        3px 3px 0 #764ba2,
+        4px 4px 0 #764ba2,
+        5px 5px 0 #764ba2,
+        6px 6px 0 #764ba2,
+        7px 7px 0 #764ba2,
+        8px 8px 10px rgba(0,0,0,0.4);
+    transform: rotateY(-10deg);
+    transition: all 0.3s ease;
+}
+
+.text-3d:hover {
+    transform: rotateY(10deg) scale(1.1);
+}
+
+/* ===================================
+   Effect 6: Animated Gradient Text
+   =================================== */
+
+.gradient-text-container {
+    text-align: center;
+}
+
+.gradient-text-animated {
+    font-size: 80px;
+    font-weight: 900;
+    background: linear-gradient(90deg, #667eea, #764ba2, #f093fb, #f5576c, #667eea);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: gradientFlow 3s linear infinite;
+}
+
+@keyframes gradientFlow {
+    to {
+        background-position: 200% center;
+    }
+}
+
+.gradient-text-container p {
+    margin-top: 20px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* ===================================
+   Effect 7: Split Reveal
+   =================================== */
+
+.split-reveal-container {
+    overflow: hidden;
+}
+
+.split-reveal {
+    font-size: 100px;
+    font-weight: 900;
+    position: relative;
+    color: transparent;
+}
+
+.split-reveal::before,
+.split-reveal::after {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    color: white;
+    overflow: hidden;
+}
+
+.split-reveal::before {
+    left: 0;
+    width: 0;
+    border-right: 4px solid #667eea;
+}
+
+.split-reveal::after {
+    right: 0;
+    width: 0;
+    border-left: 4px solid #667eea;
+}
+
+.split-reveal.visible::before,
+.split-reveal.visible::after {
+    animation: splitReveal 1.5s forwards;
+}
+
+@keyframes splitReveal {
+    to {
+        width: 50%;
+    }
+}
+
+/* ===================================
+   Effect 8: Bounce Letters
+   =================================== */
+
+.bounce-container {
+    text-align: center;
+}
+
+.bounce-text {
+    font-size: 80px;
+    font-weight: 900;
+    letter-spacing: 5px;
+    cursor: pointer;
+}
+
+.bounce-text span {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.bounce-text:hover span {
+    animation: bounce 0.6s ease;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    25% {
+        transform: translateY(-30px);
+    }
+    50% {
+        transform: translateY(0);
+    }
+    75% {
+        transform: translateY(-15px);
+    }
+}
+
+.bounce-container p {
+    margin-top: 20px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* ===================================
+   Effect 9: Neon Glow
+   =================================== */
+
+.neon-container {
+    background: #000;
+    padding: 60px;
+    border-radius: 20px;
+}
+
+.neon-text {
+    font-size: 80px;
+    font-weight: 900;
+    color: #fff;
+    text-shadow:
+        0 0 10px #667eea,
+        0 0 20px #667eea,
+        0 0 30px #667eea,
+        0 0 40px #764ba2,
+        0 0 70px #764ba2,
+        0 0 80px #764ba2,
+        0 0 100px #764ba2;
+    animation: neonPulse 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes neonPulse {
+    from {
+        text-shadow:
+            0 0 10px #667eea,
+            0 0 20px #667eea,
+            0 0 30px #667eea,
+            0 0 40px #764ba2,
+            0 0 70px #764ba2,
+            0 0 80px #764ba2,
+            0 0 100px #764ba2;
+    }
+    to {
+        text-shadow:
+            0 0 5px #667eea,
+            0 0 10px #667eea,
+            0 0 15px #667eea,
+            0 0 20px #764ba2,
+            0 0 35px #764ba2,
+            0 0 40px #764ba2,
+            0 0 50px #764ba2;
+    }
+}
+
+/* ===================================
+   Effect 10: Stroke Animation
+   =================================== */
+
+.stroke-container {
+    background: white;
+    padding: 60px;
+    border-radius: 20px;
+}
+
+.stroke-text {
+    font-size: 100px;
+    font-weight: 900;
+    color: transparent;
+    -webkit-text-stroke: 2px #667eea;
+    text-stroke: 2px #667eea;
+    opacity: 0;
+}
+
+.stroke-text.visible {
+    animation: strokeFill 2s forwards;
+}
+
+@keyframes strokeFill {
+    0% {
+        opacity: 1;
+        -webkit-text-stroke: 4px #667eea;
+        color: transparent;
+    }
+    50% {
+        opacity: 1;
+        -webkit-text-stroke: 2px #667eea;
+        color: transparent;
+    }
+    100% {
+        opacity: 1;
+        -webkit-text-stroke: 2px #667eea;
+        color: #667eea;
+    }
+}
+
+/* ===================================
+   Effect 11: Scramble/Decrypt
+   =================================== */
+
+.scramble-container {
+    text-align: center;
+}
+
+.scramble-text {
+    font-size: 72px;
+    font-weight: 900;
+    font-family: 'Courier New', monospace;
+    letter-spacing: 5px;
+}
+
+.scramble-btn {
+    margin-top: 30px;
+    padding: 15px 40px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    border-radius: 50px;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.scramble-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.4);
+}
+
+/* ===================================
+   Effect 12: Letter Flip
+   =================================== */
+
+.flip-container {
+    text-align: center;
+}
+
+.flip-text {
+    font-size: 80px;
+    font-weight: 900;
+    letter-spacing: 5px;
+}
+
+.flip-text span {
+    display: inline-block;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+}
+
+.flip-text span:hover {
+    transform: rotateY(360deg);
+    color: #667eea;
+}
+
+.flip-container p {
+    margin-top: 20px;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+/* ===================================
+   Effect 13: Blur to Clear
+   =================================== */
+
+.blur-text-container {
+    text-align: center;
+}
+
+.blur-text {
+    font-size: 90px;
+    font-weight: 900;
+    filter: blur(15px);
+    opacity: 0;
+    transition: all 1.5s ease;
+}
+
+.blur-text.visible {
+    filter: blur(0);
+    opacity: 1;
+}
+
+/* ===================================
+   Effect 14: Morphing Text
+   =================================== */
+
+.morph-container {
+    text-align: center;
+}
+
+.morph-text {
+    font-size: 56px;
+    font-weight: 700;
+}
+
+.morph-word {
+    display: inline-block;
+    color: #667eea;
+    min-width: 300px;
+    text-align: left;
+}
+
+/* ===================================
+   Effect 15: Text as Mask
+   =================================== */
+
+.mask-text-container {
+    background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><defs><linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:%23667eea"/><stop offset="100%" style="stop-color:%23764ba2"/></linearGradient></defs><rect fill="url(%23g)" width="1200" height="600"/></svg>'),
+    linear-gradient(45deg, #667eea, #764ba2, #f093fb);
+    background-size: cover;
+    padding: 100px;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.mask-text-container::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: linear-gradient(45deg, transparent, rgba(255,255,255,0.1), transparent);
+    animation: shimmer 3s infinite;
+}
+
+@keyframes shimmer {
+    0% {
+        transform: translateX(-100%) translateY(-100%) rotate(45deg);
+    }
+    100% {
+        transform: translateX(100%) translateY(100%) rotate(45deg);
+    }
+}
+
+.mask-text {
+    font-size: 140px;
+    font-weight: 900;
+    background: #0f0f1e;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    position: relative;
+    z-index: 1;
+}
+
+/* ===================================
+   Effect 16: Rainbow Text
+   =================================== */
+
+.rainbow-container {
+    text-align: center;
+}
+
+.rainbow-text {
+    font-size: 90px;
+    font-weight: 900;
+    animation: rainbow 5s linear infinite;
+}
+
+@keyframes rainbow {
+    0% { color: #ff0000; }
+    16% { color: #ff8800; }
+    33% { color: #ffff00; }
+    50% { color: #00ff00; }
+    66% { color: #0088ff; }
+    83% { color: #8800ff; }
+    100% { color: #ff0000; }
+}
+
+/* ===================================
+   End Note
+   =================================== */
+
+.end-note {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    margin-top: 50px;
+}
+
+.end-note h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.end-note p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn-back {
+    display: inline-block;
+    padding: 16px 40px;
+    background: white;
+    color: #667eea;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+.btn-back:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .page-title h1 {
+        font-size: 32px;
+    }
+
+    .effect-label {
+        font-size: 12px;
+        padding: 8px 16px;
+        max-width: 90%;
+    }
+
+    .typing-text,
+    .letter-fade,
+    .wave-text,
+    .glitch,
+    .gradient-text-animated,
+    .bounce-text,
+    .neon-text,
+    .scramble-text,
+    .flip-text,
+    .blur-text,
+    .rainbow-text {
+        font-size: 32px;
+    }
+
+    .text-3d,
+    .split-reveal,
+    .stroke-text,
+    .mask-text {
+        font-size: 48px;
+    }
+
+    .morph-text {
+        font-size: 28px;
+    }
+
+    .morph-word {
+        min-width: 150px;
+    }
+}

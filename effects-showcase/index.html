@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Effects Showcase - Choose Your Favorites</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 1200px;
+            text-align: center;
+        }
+
+        h1 {
+            color: white;
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-shadow: 0 4px 20px rgba(0,0,0,0.3);
+        }
+
+        p {
+            color: rgba(255,255,255,0.9);
+            font-size: 20px;
+            margin-bottom: 60px;
+        }
+
+        .showcase-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .showcase-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            text-decoration: none;
+            color: #333;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .showcase-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #667eea, #764ba2);
+        }
+
+        .showcase-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        .card-icon {
+            font-size: 60px;
+            margin-bottom: 20px;
+        }
+
+        .card-title {
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #667eea;
+        }
+
+        .card-description {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .effect-count {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: white;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .note {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 40px;
+            backdrop-filter: blur(10px);
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 32px;
+            }
+            p {
+                font-size: 16px;
+            }
+            .showcase-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎨 Effects Showcase</h1>
+        <p>Explore different effects and choose your favorites for the website!</p>
+
+        <div class="showcase-grid">
+            <a href="scrolling-effects.html" class="showcase-card">
+                <div class="card-icon">📜</div>
+                <h2 class="card-title">Scrolling Effects</h2>
+                <p class="card-description">
+                    Horizontal scrolling, vertical parallax, smooth scroll animations, scroll-triggered effects, sticky elements, and more!
+                </p>
+                <span class="effect-count">12+ Effects</span>
+            </a>
+
+            <a href="text-effects.html" class="showcase-card">
+                <div class="card-icon">✨</div>
+                <h2 class="card-title">Text & Letter Effects</h2>
+                <p class="card-description">
+                    Letter animations, typing effects, text reveals, glitch effects, gradient text, 3D text, and creative typography!
+                </p>
+                <span class="effect-count">15+ Effects</span>
+            </a>
+
+            <a href="gallery-effects.html" class="showcase-card">
+                <div class="card-icon">🖼️</div>
+                <h2 class="card-title">Gallery & Grid Animations</h2>
+                <p class="card-description">
+                    Masonry layouts, grid animations, hover effects, image reveals, carousel effects, and interactive galleries!
+                </p>
+                <span class="effect-count">14+ Effects</span>
+            </a>
+        </div>
+
+        <div class="note">
+            <strong>💡 How to use:</strong> Click on each card to see live demos. Hover and interact with each effect. Tell me which ones you like and I'll implement them in your project!
+        </div>
+    </div>
+</body>
+</html>

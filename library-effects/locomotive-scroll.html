@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Locomotive Scroll Effects</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css">
+    <link rel="stylesheet" href="css/locomotive.css">
+</head>
+<body>
+    <div data-scroll-container>
+        <a href="index.html" class="back-btn">← Back</a>
+
+        <section class="intro" data-scroll-section>
+            <h1 data-scroll data-scroll-speed="2">Locomotive Scroll</h1>
+            <p data-scroll data-scroll-speed="1">Buttery smooth scrolling experience</p>
+        </section>
+
+        <!-- Effect 1: Smooth Parallax -->
+        <section class="effect-section" data-scroll-section>
+            <div class="label">Locomotive #1: Smooth Parallax Background</div>
+            <div class="parallax-bg" data-scroll data-scroll-speed="-2">
+                <div class="parallax-content" data-scroll data-scroll-speed="1">
+                    <h2>PARALLAX DEPTH</h2>
+                    <p>Background moves slower than content</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Effect 2: Horizontal Scroll -->
+        <section class="horizontal-section" data-scroll-section>
+            <div class="label">Locomotive #2: Horizontal Scroll Trigger</div>
+            <div class="horizontal-wrapper" data-scroll data-scroll-direction="horizontal" data-scroll-speed="6">
+                <div class="h-panel">Panel 1</div>
+                <div class="h-panel">Panel 2</div>
+                <div class="h-panel">Panel 3</div>
+                <div class="h-panel">Panel 4</div>
+            </div>
+        </section>
+
+        <!-- Effect 3: Speed Variations -->
+        <section class="speed-section" data-scroll-section>
+            <div class="label">Locomotive #3: Different Scroll Speeds</div>
+            <div class="speed-container">
+                <div class="speed-box" data-scroll data-scroll-speed="1">Speed 1x</div>
+                <div class="speed-box" data-scroll data-scroll-speed="3">Speed 3x</div>
+                <div class="speed-box" data-scroll data-scroll-speed="5">Speed 5x</div>
+                <div class="speed-box" data-scroll data-scroll-speed="-2">Speed -2x</div>
+            </div>
+        </section>
+
+        <!-- Effect 4: Scale on Scroll -->
+        <section class="scale-section" data-scroll-section>
+            <div class="label">Locomotive #4: Scale Transform</div>
+            <div class="scale-item" data-scroll data-scroll-speed="1" data-scroll-call="scaleElement">
+                <h2>SCALES UP</h2>
+                <p>As you scroll</p>
+            </div>
+        </section>
+
+        <!-- Effect 5: Sticky Element -->
+        <section class="sticky-section" data-scroll-section>
+            <div class="label">Locomotive #5: Sticky Pin Effect</div>
+            <div class="sticky-container">
+                <div class="sticky-text" data-scroll data-scroll-sticky data-scroll-target=".sticky-container">
+                    <h2>PINNED</h2>
+                    <p>Stays while you scroll</p>
+                </div>
+                <div class="sticky-spacer"></div>
+            </div>
+        </section>
+
+        <!-- Effect 6: Rotate on Scroll -->
+        <section class="rotate-section" data-scroll-section>
+            <div class="label">Locomotive #6: Rotation Effect</div>
+            <div class="rotate-container">
+                <div class="rotate-box" data-scroll data-scroll-rotate="90">Rotate 90°</div>
+                <div class="rotate-box" data-scroll data-scroll-rotate="180">Rotate 180°</div>
+                <div class="rotate-box" data-scroll data-scroll-rotate="-90">Rotate -90°</div>
+            </div>
+        </section>
+
+        <!-- Effect 7: Opacity Fade -->
+        <section class="fade-section" data-scroll-section>
+            <div class="label">Locomotive #7: Opacity Transitions</div>
+            <div class="fade-grid">
+                <div class="fade-item" data-scroll data-scroll-speed="1" data-scroll-delay="0">Item 1</div>
+                <div class="fade-item" data-scroll data-scroll-speed="1" data-scroll-delay="0.1">Item 2</div>
+                <div class="fade-item" data-scroll data-scroll-speed="1" data-scroll-delay="0.2">Item 3</div>
+                <div class="fade-item" data-scroll data-scroll-speed="1" data-scroll-delay="0.3">Item 4</div>
+            </div>
+        </section>
+
+        <!-- Effect 8: Text Reveal -->
+        <section class="text-reveal-section" data-scroll-section>
+            <div class="label">Locomotive #8: Text Reveal Animation</div>
+            <h2 class="reveal-text" data-scroll data-scroll-speed="1">
+                <span data-scroll data-scroll-speed="2">SMOOTH</span>
+                <span data-scroll data-scroll-speed="1.5">SCROLLING</span>
+                <span data-scroll data-scroll-speed="1">EXPERIENCE</span>
+            </h2>
+        </section>
+
+        <section class="end-section" data-scroll-section>
+            <h2 data-scroll data-scroll-speed="2">🚀 Locomotive Scroll!</h2>
+            <p data-scroll data-scroll-speed="1">Smooth as butter</p>
+            <a href="index.html" class="btn-back" data-scroll data-scroll-speed="0.5">← Back to Menu</a>
+        </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+    <script src="js/locomotive.js"></script>
+</body>
+</html>

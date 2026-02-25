@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery & Grid Effects Showcase</title>
+    <link rel="stylesheet" href="css/gallery-effects.css">
+</head>
+<body>
+    <a href="index.html" class="back-btn">← Back to Menu</a>
+
+    <div class="page-title">
+        <h1>Gallery & Grid Animations</h1>
+        <p>Hover and interact with each gallery style</p>
+    </div>
+
+    <!-- Effect 1: Hover Zoom Gallery -->
+    <section class="effect-demo">
+        <div class="effect-label">Effect #1: Zoom on Hover Gallery</div>
+        <div class="gallery zoom-gallery">
+            <div class="gallery-item" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <div class="item-content">
+                    <h3>Project 1</h3>
+                    <p>Hover to zoom</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <div class="item-content">
+                    <h3>Project 2</h3>
+                    <p>Smooth scale</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                <div class="item-content">
+                    <h3>Project 3</h3>
+                    <p>CSS Transform</p>
+                </div>
+            </div>
+            <div class="gallery-item" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                <div class="item-content">
+                    <h3>Project 4</h3>
+                    <p>Interactive</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Effect 2: Slide Up Overlay -->
+    <section class="effect-demo">
+        <div class="effect-label">Effect #2: Slide Up Overlay on Hover</div>
+        <div class="gallery slide-up-gallery">
+            <div class="slide-item">
+                <div class="slide-bg" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);"></div>
+                <div class="slide-overlay">
+                    <h3>Architecture</h3>
+                    <p>Modern buildings and innovative designs for the future</p>
+                    <button class="view-btn">View Project</button>
+                </div>
+            </div>
+            <div class="slide-item">
+                <div class="slide-bg" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);"></div>
+                <div class="slide-overlay">
+                    <h3>Interior Design</h3>
+                    <p>Elegant spaces that inspire and delight</p>
+                    <button class="view-btn">View Project</button>
+                </div>
+            </div>
+            <div class="slide-item">
+                <div class="slide-bg" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);"></div>
+                <div class="slide-overlay">
+                    <h3>Construction</h3>
+                    <p>Quality craftsmanship in every detail</p>
+                    <button class="view-btn">View Project</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Effect 3: Masonry Grid -->
+    <section class="effect-demo">
+        <div class="effect-label">Effect #3: Masonry Layout (Pinterest-style)</div>
+        <div class="masonry-grid" data-scroll>
+            <div class="masonry-item" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); height: 250px;">
+                <h4>Tall Item</h4>
+            </div>
+            <div class="masonry-item" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); height: 180px;">
+                <h4>Short</h4>
+            </div>
+            <div class="masonry-item" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); height: 300px;">
+                <h4>Extra Tall</h4>
+            </div>
+            <div class="masonry-item" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); height: 200px;">
+                <h4>Medium</h4>
+            </div>
+            <div class="masonry-item" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); height: 220px;">
+                <h4>Item 5</h4>
+            </div>
+            <div class="masonry-item" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%); height: 280px;">
+                <h4>Tall Item</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Effect 4: Flip Cards -->
+    <section class="effect-demo">
+        <div class="effect-label">Effect #4: 3D Flip Cards (Click to Flip)</div>
+        <div class="flip-gallery">
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                        <h3>Front Side</h3>
+                        <p>Click me!</p>
+                    </div>
+                    <div class="flip-card-back" style="background: linear-gradient(135deg, #f5576c 0%, #f093fb 100%);">
+                        <h3>Back Side</h3>
+                        <p>Details here</p>
+                        <button class="view-btn">Learn More</button>
+                    </div>
+                </div>
+            </div>
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <h3>Design</h3>
+                        <p>Click me!</p>
+                    </div>
+                    <div class="flip-card-back" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <h3>Interior</h3>
+                        <p>Beautiful spaces</p>
+                        <button class="view-btn">Explore</button>
+                    </div>
+                </div>
+            </div>
+            <div class="flip-card">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <h3>Build</h3>
+                        <p>Click me!</p>
+                    </div>
+                    <div class="flip-card-back" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                        <h3>Quality</h3>
+                        <p>Expert craftsmanship</p>
+                        <button class="view-btn">View Work</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Effect 5: Staggered Grid Animation -->
+    <section class="effect-demo">
+        <div class="effect-label">Effect #5: Staggered Grid Entrance</div>
+        <div class="stagger-grid" data-scroll>
+            <div class="stagger-box" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">1</div>
+            <div class="stagger-box" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">2</div>
+            <div class="stagger-box" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">3</div>
+            <div class="stagger-box" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">4</div>
+            <div class="stagger-box" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">5</div>
+            <div class="stagger-box" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">6</div>
+            <div class="stagger-box" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">7</div>
+            <div class="stagger-box" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">8</div>
+        </div>
+    </section>
+
+    <!-- Effect 6: Hover Tilt (3D) -->
+    <section class="effect-demo">
+        <div class="effect-label">Effect #6: 3D Tilt on Hover</div>
+        <div class="tilt-gallery">
+            <div class="tilt-card" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <h3>Tilt Me</h3>
+                <p>Move your mouse</p>
+            </div>
+            <div class="tilt-card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <h3>3D Effect</h3>
+                <p>Follows cursor</p>
+            </div>
+            <div class="tilt-card" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                <h3>Interactive</h3>
+                <p>Pure CSS + JS</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Effect 7: Grid with Expand on Click -->
+    <section class="effect-demo">
+        <div class="effect-label">Effect #7: Expand on Click Gallery</div>
+        <div class="expand-gallery">
+            <div class="expand-item" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <div class="expand-title">Click to Expand</div>
+                <div class="expand-content">
+                    <h3>Project Details</h3>
+                    <p>This is the expanded view with more information about the project.</p>
+                    <button class="close-btn">×</button>
+                </div>
+            </div>
+            <div class="expand-item" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <div class="expand-title">Interior Design</div>
+                <div class="expand-content">
+                    <h3>Beautiful Spaces</h3>
+                    <p>Modern interior design with attention to every detail.</p>
+                    <button class="close-btn">×</button>
+                </div>
+            </div>
+            <div class="expand-item" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                <div class="expand-title">Architecture</div>
+                <div class="expand-content">
+                    <h3>Innovative Designs</h3>
+                    <p>Cutting-edge architectural solutions for modern living.</p>
+                    <button class="close-btn">×</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Effect 8: Parallax Cards -->
+    <section class="effect-demo">
+        <div class="effect-label">Effect #8: Parallax Hover Cards</div>
+        <div class="parallax-gallery">
+            <div class="parallax-card">
+                <div class="parallax-bg" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+                <div class="parallax-content">
+                    <h3>Layer 1</h3>
+                    <p>Moves on hover</p>
+                </div>
+            </div>
+            <div class="parallax-card">
+                <div class="parallax-bg" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+                <div class="parallax-content">
+                    <h3>Layer 2</h3>
+                    <p>Depth effect</p>
+                </div>
+            </div>
+            <div class="parallax-card">
+                <div class="parallax-bg" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+                <div class="parallax-content">
+                    <h3>Layer 3</h3>
+                    <p>3D illusion</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Effect 9: Filter & Sort Gallery -->
+    <section class="effect-demo">
+        <div class="effect-label">Effect #9: Filterable Gallery</div>
+        <div class="filter-controls">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="design">Design</button>
+            <button class="filter-btn" data-filter="build">Build</button>
+            <button class="filter-btn" data-filter="interior">Interior</button>
+        </div>
+        <div class="filter-gallery">
+            <div class="filter-item" data-category="design" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <h4>Design 1</h4>
+            </div>
+            <div class="filter-item" data-category="build" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <h4>Build 1</h4>
+            </div>
+            <div class="filter-item" data-category="interior" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                <h4>Interior 1</h4>
+            </div>
+            <div class="filter-item" data-category="design" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                <h4>Design 2</h4>
+            </div>
+            <div class="filter-item" data-category="build" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                <h4>Build 2</h4>
+            </div>
+            <div class="filter-item" data-category="interior" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                <h4>Interior 2</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Effect 10: Infinite Scroll Gallery -->
+    <section class="effect-demo">
+        <div class="effect-label">Effect #10: Infinite Horizontal Scroll</div>
+        <div class="infinite-scroll">
+            <div class="scroll-track">
+                <div class="scroll-item" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">Item 1</div>
+                <div class="scroll-item" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">Item 2</div>
+                <div class="scroll-item" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">Item 3</div>
+                <div class="scroll-item" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">Item 4</div>
+                <div class="scroll-item" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">Item 5</div>
+                <!-- Duplicates for seamless loop -->
+                <div class="scroll-item" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">Item 1</div>
+                <div class="scroll-item" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">Item 2</div>
+                <div class="scroll-item" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">Item 3</div>
+                <div class="scroll-item" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">Item 4</div>
+                <div class="scroll-item" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">Item 5</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Effect 11: Grid Morph Animation -->
+    <section class="effect-demo">
+        <div class="effect-label">Effect #11: Grid Layout Morph</div>
+        <button class="morph-btn">Change Layout</button>
+        <div class="morph-grid">
+            <div class="morph-item" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">1</div>
+            <div class="morph-item" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">2</div>
+            <div class="morph-item" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">3</div>
+            <div class="morph-item" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">4</div>
+            <div class="morph-item" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">5</div>
+            <div class="morph-item" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">6</div>
+        </div>
+    </section>
+
+    <!-- Effect 12: Hover Reveal Info -->
+    <section class="effect-demo">
+        <div class="effect-label">Effect #12: Reveal Info on Hover (Corners)</div>
+        <div class="reveal-gallery">
+            <div class="reveal-card" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <div class="reveal-overlay">
+                    <h3>Project Title</h3>
+                    <p>Description appears from corners</p>
+                    <button class="view-btn">View</button>
+                </div>
+            </div>
+            <div class="reveal-card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <div class="reveal-overlay">
+                    <h3>Design Work</h3>
+                    <p>Elegant reveal animation</p>
+                    <button class="view-btn">View</button>
+                </div>
+            </div>
+            <div class="reveal-card" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                <div class="reveal-overlay">
+                    <h3>Architecture</h3>
+                    <p>Modern and clean</p>
+                    <button class="view-btn">View</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Effect 13: Lightbox Gallery -->
+    <section class="effect-demo">
+        <div class="effect-label">Effect #13: Lightbox/Modal Gallery</div>
+        <div class="lightbox-gallery">
+            <div class="lightbox-thumb" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <span>Click to Open</span>
+            </div>
+            <div class="lightbox-thumb" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <span>Full Screen</span>
+            </div>
+            <div class="lightbox-thumb" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                <span>Modal View</span>
+            </div>
+        </div>
+        <div class="lightbox-modal">
+            <button class="lightbox-close">×</button>
+            <div class="lightbox-content" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <h2>Full Screen View</h2>
+                <p>This is the lightbox modal view</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Effect 14: Carousel/Slider -->
+    <section class="effect-demo">
+        <div class="effect-label">Effect #14: Image Carousel/Slider</div>
+        <div class="carousel-container">
+            <button class="carousel-btn prev">‹</button>
+            <div class="carousel">
+                <div class="carousel-item active" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                    <h3>Slide 1</h3>
+                </div>
+                <div class="carousel-item" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                    <h3>Slide 2</h3>
+                </div>
+                <div class="carousel-item" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                    <h3>Slide 3</h3>
+                </div>
+            </div>
+            <button class="carousel-btn next">›</button>
+            <div class="carousel-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+    <div class="end-note">
+        <h2>🎉 That's all 14 gallery effects!</h2>
+        <p>Tell me which ones you want in your architecture website</p>
+        <a href="index.html" class="btn-back">← Back to Menu</a>
+    </div>
+
+    <script src="js/gallery-effects.js"></script>
+</body>
+</html>

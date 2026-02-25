@@ -1,0 +1,25 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#000;color:#fff;overflow-x:hidden;}
+.back-btn{position:fixed;top:30px;left:30px;z-index:10000;padding:12px 28px;background:rgba(255,255,255,0.05);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.1);border-radius:50px;color:#fff;text-decoration:none;font-weight:600;}
+.intro{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;}
+.intro h1{font-size:clamp(60px,12vw,140px);font-weight:900;margin-bottom:20px;}
+.intro p{font-size:20px;color:rgba(255,255,255,0.5);}
+.effect-section{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:80px 40px;position:relative;}
+.label{position:absolute;top:40px;padding:10px 24px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:50px;font-size:14px;font-weight:600;}
+.effect-section h2{font-size:clamp(48px,10vw,120px);font-weight:900;text-align:center;line-height:1.2;}
+.char-anim .char{opacity:0;transform:translateY(100px);}
+.word-anim .word{opacity:0;transform:translateY(50px);display:inline-block;margin:0 10px;}
+.line-container{max-width:800px;}
+.line-anim .line{opacity:0;transform:translateX(-100px);display:block;}
+.rotate-chars .char{opacity:0;transform:rotate(180deg);display:inline-block;}
+.wave-anim .char{display:inline-block;}
+.split-center .char{opacity:0;display:inline-block;}
+.blur-chars .char{filter:blur(20px);opacity:0;display:inline-block;}
+.scale-chars .char{transform:scale(0);display:inline-block;}
+.color-shift .char{display:inline-block;color:#fff;}
+.perspective-container{perspective:1000px;}
+.perspective-text .char{display:inline-block;transform:rotateY(90deg);opacity:0;}
+.end-section{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);text-align:center;padding:60px 40px;}
+.end-section h2{font-size:clamp(40px,8vw,80px);font-weight:900;margin-bottom:20px;}
+.end-section p{font-size:20px;margin-bottom:40px;}
+.btn-back{display:inline-block;padding:16px 40px;background:#fff;color:#667eea;text-decoration:none;border-radius:50px;font-weight:700;}

@@ -1,0 +1,42 @@
+html.has-scroll-smooth{overflow:hidden;}
+html.has-scroll-dragging{user-select:none;}
+.has-scroll-smooth body{overflow:hidden;}
+.has-scroll-smooth [data-scroll-container]{min-height:100vh;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#000;color:#fff;}
+.back-btn{position:fixed;top:30px;left:30px;z-index:10000;padding:12px 28px;background:rgba(255,255,255,0.05);backdrop-filter:blur(20px);border:1px solid rgba(255,255,255,0.1);border-radius:50px;color:#fff;text-decoration:none;font-weight:600;}
+.intro{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;}
+.intro h1{font-size:clamp(60px,12vw,140px);font-weight:900;margin-bottom:20px;}
+.intro p{font-size:20px;color:rgba(255,255,255,0.5);}
+.effect-section{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:80px 40px;position:relative;}
+.label{position:absolute;top:40px;padding:10px 24px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:50px;font-size:14px;font-weight:600;}
+.parallax-bg{width:100%;max-width:1000px;height:600px;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);border-radius:24px;position:relative;overflow:hidden;}
+.parallax-content{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);text-align:center;z-index:10;}
+.parallax-content h2{font-size:60px;font-weight:900;margin-bottom:10px;}
+.horizontal-section{min-height:100vh;padding:100px 0;overflow-x:hidden;}
+.horizontal-wrapper{display:flex;gap:40px;padding:40px;}
+.h-panel{min-width:80vw;height:400px;background:linear-gradient(135deg,rgba(102,126,234,0.3) 0%,rgba(118,75,162,0.3) 100%);border:1px solid rgba(255,255,255,0.1);border-radius:20px;display:flex;align-items:center;justify-content:center;font-size:48px;font-weight:900;}
+.speed-section{min-height:150vh;}
+.speed-container{display:flex;flex-direction:column;gap:100px;padding:100px 0;}
+.speed-box{padding:60px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:20px;text-align:center;font-size:32px;font-weight:700;max-width:600px;margin:0 auto;}
+.scale-section{min-height:150vh;}
+.scale-item{padding:100px;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);border-radius:24px;text-align:center;max-width:800px;}
+.scale-item h2{font-size:80px;font-weight:900;margin-bottom:20px;}
+.sticky-section{min-height:200vh;}
+.sticky-container{position:relative;height:200vh;}
+.sticky-text{padding:80px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:24px;text-align:center;}
+.sticky-text h2{font-size:60px;font-weight:900;margin-bottom:10px;}
+.sticky-spacer{height:100vh;}
+.rotate-section{min-height:150vh;}
+.rotate-container{display:flex;flex-direction:column;gap:200px;}
+.rotate-box{width:200px;height:200px;background:linear-gradient(135deg,#f093fb 0%,#f5576c 100%);border-radius:20px;display:flex;align-items:center;justify-content:center;font-weight:700;margin:0 auto;}
+.fade-section{min-height:120vh;}
+.fade-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:40px;max-width:800px;}
+.fade-item{height:200px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.1);border-radius:20px;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:700;}
+.text-reveal-section{min-height:100vh;}
+.reveal-text{font-size:clamp(40px,8vw,100px);font-weight:900;text-align:center;}
+.reveal-text span{display:inline-block;margin:0 20px;}
+.end-section{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);text-align:center;padding:60px 40px;}
+.end-section h2{font-size:clamp(40px,8vw,80px);font-weight:900;margin-bottom:20px;}
+.end-section p{font-size:20px;margin-bottom:40px;}
+.btn-back{display:inline-block;padding:16px 40px;background:#fff;color:#667eea;text-decoration:none;border-radius:50px;font-weight:700;}
