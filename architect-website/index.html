@@ -158,7 +158,7 @@
                             <!-- Award 1 -->
                             <div class="award-item blur-reveal">
                                 <div class="award-badge">
-                                    <img src="https://via.placeholder.com/80x100/1a1a1a/ffffff?text=EU+22" alt="Award Badge">
+                                    <img src="images/aaawards.jpg" alt="Award Badge">
                                 </div>
                                 <div class="award-image">
                                     <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=300&h=200&fit=crop" alt="H77 Diamond House">
@@ -169,14 +169,14 @@
                                 </div>
                                 <div class="award-year">2022</div>
                                 <div class="award-action">
-                                    <button class="award-view-btn">VIEW MORE</button>
+                                    <button class="award-view-btn" data-award-id="1">VIEW MORE</button>
                                 </div>
                             </div>
 
                             <!-- Award 2 -->
                             <div class="award-item blur-reveal">
                                 <div class="award-badge">
-                                    <img src="https://via.placeholder.com/80x100/1a1a1a/ffffff?text=EU+19" alt="Award Badge">
+                                    <img src="images/aaawards.jpg" alt="Award Badge">
                                 </div>
                                 <div class="award-image">
                                     <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=300&h=200&fit=crop" alt="Apartment Building">
@@ -187,14 +187,14 @@
                                 </div>
                                 <div class="award-year">2019</div>
                                 <div class="award-action">
-                                    <button class="award-view-btn">VIEW MORE</button>
+                                    <button class="award-view-btn" data-award-id="2">VIEW MORE</button>
                                 </div>
                             </div>
 
                             <!-- Award 3 -->
                             <div class="award-item blur-reveal">
                                 <div class="award-badge">
-                                    <img src="https://via.placeholder.com/80x100/1a1a1a/ffffff?text=EU+17" alt="Award Badge">
+                                    <img src="images/aaawards.jpg" alt="Award Badge">
                                 </div>
                                 <div class="award-image">
                                     <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=300&h=200&fit=crop" alt="Optical Store">
@@ -205,14 +205,14 @@
                                 </div>
                                 <div class="award-year">2017</div>
                                 <div class="award-action">
-                                    <button class="award-view-btn">VIEW MORE</button>
+                                    <button class="award-view-btn" data-award-id="3">VIEW MORE</button>
                                 </div>
                             </div>
 
                             <!-- Award 4 -->
                             <div class="award-item blur-reveal">
                                 <div class="award-badge">
-                                    <img src="https://via.placeholder.com/80x100/1a1a1a/ffffff?text=EU+15" alt="Award Badge">
+                                    <img src="images/aaawards.jpg" alt="Award Badge">
                                 </div>
                                 <div class="award-image">
                                     <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=300&h=200&fit=crop" alt="House">
@@ -223,14 +223,14 @@
                                 </div>
                                 <div class="award-year">2015</div>
                                 <div class="award-action">
-                                    <button class="award-view-btn">VIEW MORE</button>
+                                    <button class="award-view-btn" data-award-id="4">VIEW MORE</button>
                                 </div>
                             </div>
 
                             <!-- Award 5 -->
                             <div class="award-item blur-reveal">
                                 <div class="award-badge">
-                                    <img src="https://via.placeholder.com/80x100/1a1a1a/ffffff?text=ARCH+24" alt="Award Badge">
+                                    <img src="images/aaawards.jpg" alt="Award Badge">
                                 </div>
                                 <div class="award-image">
                                     <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?w=300&h=200&fit=crop" alt="Coastal House">
@@ -241,7 +241,7 @@
                                 </div>
                                 <div class="award-year">2024</div>
                                 <div class="award-action">
-                                    <button class="award-view-btn">VIEW MORE</button>
+                                    <button class="award-view-btn" data-award-id="5">VIEW MORE</button>
                                 </div>
                             </div>
                         </div>
@@ -359,6 +359,80 @@
         </div>
 
         <div class="modal-thumbnails"></div>
+    </div>
+
+    <!-- Award Detail Modal -->
+    <div class="award-modal" id="awardModal">
+        <button class="award-modal-close" aria-label="Close">&times;</button>
+        
+        <div class="award-modal-scroll">
+            <!-- Gallery Section -->
+            <div class="award-modal-gallery">
+                <div class="award-modal-main-image">
+                    <button class="award-modal-nav award-modal-prev" aria-label="Previous image">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 18l-6-6 6-6"/>
+                        </svg>
+                    </button>
+                    
+                    <img class="award-modal-image" src="" alt="Award project image">
+                    
+                    <button class="award-modal-nav award-modal-next" aria-label="Next image">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 18l6-6-6-6"/>
+                        </svg>
+                    </button>
+                </div>
+                
+                <div class="award-modal-thumbnails"></div>
+            </div>
+            
+            <!-- Scroll Indicator -->
+            <div class="award-modal-scroll-indicator">
+                <span>Scroll for details</span>
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 5v14M5 12l7 7 7-7"/>
+                </svg>
+            </div>
+            
+            <!-- Project Info Section -->
+            <div class="award-modal-info">
+                <div class="award-modal-header">
+                    <span class="award-modal-badge"></span>
+                    <h2 class="award-modal-title"></h2>
+                    <p class="award-modal-subtitle"></p>
+                </div>
+                
+                <div class="award-modal-details">
+                    <div class="award-modal-detail-item">
+                        <span class="detail-label">LOCATION</span>
+                        <span class="detail-value award-modal-location"></span>
+                    </div>
+                    <div class="award-modal-detail-item">
+                        <span class="detail-label">YEAR</span>
+                        <span class="detail-value award-modal-year"></span>
+                    </div>
+                    <div class="award-modal-detail-item">
+                        <span class="detail-label">CATEGORY</span>
+                        <span class="detail-value award-modal-category"></span>
+                    </div>
+                    <div class="award-modal-detail-item">
+                        <span class="detail-label">AREA</span>
+                        <span class="detail-value award-modal-area"></span>
+                    </div>
+                </div>
+                
+                <div class="award-modal-description">
+                    <h3>About the Project</h3>
+                    <p class="award-modal-desc-text"></p>
+                </div>
+                
+                <div class="award-modal-award-info">
+                    <h3>Award Recognition</h3>
+                    <p class="award-modal-award-text"></p>
+                </div>
+            </div>
+        </div>
     </div>
 
     <!-- Scripts -->

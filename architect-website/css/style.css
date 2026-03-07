@@ -1080,3 +1080,313 @@ html, body {
         font-size: 10px;
     }
 }
+
+/* ===================================
+   Award Detail Modal
+   =================================== */
+
+.award-modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.98);
+    z-index: 2000;
+    backdrop-filter: blur(20px);
+}
+
+.award-modal.active {
+    display: block;
+}
+
+.award-modal-close {
+    position: fixed;
+    top: 30px;
+    right: 40px;
+    width: 50px;
+    height: 50px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--white);
+    font-size: 32px;
+    cursor: pointer;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    z-index: 2001;
+}
+
+.award-modal-close:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: rotate(90deg);
+}
+
+.award-modal-scroll {
+    height: 100vh;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+}
+
+.award-modal-scroll::-webkit-scrollbar {
+    width: 6px;
+}
+
+.award-modal-scroll::-webkit-scrollbar-track {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.award-modal-scroll::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 3px;
+}
+
+/* Gallery Section */
+.award-modal-gallery {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 80px 60px 40px;
+    gap: 30px;
+}
+
+.award-modal-main-image {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+.award-modal-image {
+    max-width: 100%;
+    max-height: 60vh;
+    object-fit: contain;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.award-modal-nav {
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--white);
+    cursor: pointer;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+}
+
+.award-modal-nav:hover {
+    background: rgba(255, 255, 255, 0.1);
+    transform: scale(1.1);
+}
+
+.award-modal-nav:disabled {
+    opacity: 0.3;
+    cursor: not-allowed;
+}
+
+.award-modal-thumbnails {
+    display: flex;
+    gap: 12px;
+    max-width: 800px;
+    overflow-x: auto;
+    padding: 10px 0;
+}
+
+.award-modal-thumbnails::-webkit-scrollbar {
+    height: 4px;
+}
+
+.award-modal-thumbnails::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 2px;
+}
+
+.award-modal-thumb {
+    width: 100px;
+    height: 70px;
+    object-fit: cover;
+    cursor: pointer;
+    border: 2px solid transparent;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    opacity: 0.5;
+    flex-shrink: 0;
+}
+
+.award-modal-thumb:hover,
+.award-modal-thumb.active {
+    opacity: 1;
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Scroll Indicator */
+.award-modal-scroll-indicator {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    color: var(--gray);
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateY(0);
+    }
+    40% {
+        transform: translateY(-10px);
+    }
+    60% {
+        transform: translateY(-5px);
+    }
+}
+
+/* Project Info Section */
+.award-modal-info {
+    min-height: 100vh;
+    padding: 80px 60px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.award-modal-header {
+    text-align: center;
+    margin-bottom: 60px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.award-modal-badge {
+    display: inline-block;
+    padding: 8px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 20px;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: var(--gray);
+    margin-bottom: 20px;
+}
+
+.award-modal-title {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(32px, 5vw, 56px);
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    margin-bottom: 12px;
+}
+
+.award-modal-subtitle {
+    font-size: 16px;
+    color: var(--gray);
+    letter-spacing: 0.1em;
+}
+
+.award-modal-details {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+    margin-bottom: 60px;
+    padding: 40px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.award-modal-detail-item {
+    text-align: center;
+}
+
+.detail-label {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    color: var(--gray);
+    margin-bottom: 10px;
+}
+
+.detail-value {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.award-modal-description,
+.award-modal-award-info {
+    margin-bottom: 50px;
+}
+
+.award-modal-description h3,
+.award-modal-award-info h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    margin-bottom: 20px;
+    color: var(--white);
+}
+
+.award-modal-desc-text,
+.award-modal-award-text {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--gray);
+}
+
+/* Award Modal Responsive */
+@media (max-width: 1024px) {
+    .award-modal-gallery {
+        padding: 80px 30px 40px;
+    }
+    
+    .award-modal-info {
+        padding: 60px 30px;
+    }
+    
+    .award-modal-details {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .award-modal-close {
+        top: 20px;
+        right: 20px;
+        width: 40px;
+        height: 40px;
+        font-size: 24px;
+    }
+    
+    .award-modal-gallery {
+        padding: 70px 20px 30px;
+    }
+    
+    .award-modal-nav {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .award-modal-main-image {
+        gap: 15px;
+    }
+    
+    .award-modal-info {
+        padding: 40px 20px;
+    }
+    
+    .award-modal-details {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+}
