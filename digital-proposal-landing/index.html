@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Monthly Digital Services for SMBs — Website, SEO, Ads from $349/mo. This offer stands 24 hours.">
+  <title>Digital Services Proposal — Offer expires in 24h</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0c0c0d;
+      --surface: #161618;
+      --surface-elevated: #1c1c1f;
+      --text: #e4e4e7;
+      --text-muted: #a1a1aa;
+      --accent: #22c55e;
+      --accent-hover: #16a34a;
+      --urgency: #f43f5e;
+      --border: #27272a;
+      --radius: 12px;
+      --radius-lg: 20px;
+      --space: clamp(1rem, 2.5vw, 1.5rem);
+      --max-w: 1200px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+
+    body {
+      margin: 0;
+      font-family: 'DM Sans', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+    /* Urgency bar — sticky, above fold, Hormozi-style */
+    .urgency-bar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: linear-gradient(135deg, #1a0a0e 0%, #0d1117 50%, #0a0f14 100%);
+      border-bottom: 2px solid var(--urgency);
+      padding: 0.85rem 1rem;
+      text-align: center;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    }
+    .urgency-bar p {
+      margin: 0;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+    .urgency-bar strong { color: var(--urgency); }
+    .urgency-stack {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem 1.5rem;
+      margin-top: 0.6rem;
+    }
+    .urgency-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.4rem 0.9rem;
+      background: rgba(244, 63, 94, 0.08);
+      border: 1px solid rgba(244, 63, 94, 0.35);
+      border-radius: var(--radius);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .urgency-item.save {
+      background: rgba(34, 197, 94, 0.12);
+      border-color: rgba(34, 197, 94, 0.4);
+      color: var(--accent);
+      font-size: 1rem;
+    }
+    .timer {
+      display: inline-flex;
+      align-items: flex-start;
+      gap: 0.5rem;
+      justify-content: center;
+    }
+    .timer-block {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.15rem;
+    }
+    .timer-num {
+      font-variant-numeric: tabular-nums;
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: #fff;
+      line-height: 1;
+    }
+    .timer-label {
+      font-size: 0.6rem;
+      font-weight: 600;
+      color: rgba(255,255,255,0.7);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .timer-colon {
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: #fff;
+      line-height: 1;
+      margin-top: -0.1rem;
+    }
+    .slots-bar {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    .slots-bar .filled { color: var(--accent); }
+    .slots-bar .left { color: var(--urgency); }
+
+    /* Milestones */
+    .milestones { margin: 1.5rem 0; }
+    .milestone {
+      display: grid;
+      grid-template-columns: 3rem 1fr;
+      gap: 1rem;
+      padding: 1rem 0;
+      border-bottom: 1px solid var(--border);
+      align-items: start;
+    }
+    .milestone:last-child { border-bottom: none; }
+    .milestone-num {
+      width: 2.5rem;
+      height: 2.5rem;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: var(--accent);
+    }
+    .milestone h3 { margin: 0 0 0.25rem; font-size: 1rem; font-weight: 600; }
+    .milestone .when { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.25rem; }
+    .milestone ul { margin: 0; padding-left: 1.2rem; font-size: 0.9rem; }
+    .milestone li { margin-bottom: 0.2rem; }
+
+    /* Bonuses */
+    .bonus-list { margin-top: 1rem; list-style: none; padding-left: 0; }
+    .bonus-list li { display: flex; align-items: flex-start; gap: 0.5rem; margin-bottom: 0.5rem; }
+    .bonus-list li::before { content: "✓"; color: var(--accent); font-weight: 700; flex-shrink: 0; }
+
+    /* Layout */
+    .container { width: 100%; max-width: var(--max-w); margin: 0 auto; padding: 0 1.25rem; }
+    .hero {
+      padding: clamp(2rem, 6vw, 4rem) 0;
+      text-align: center;
+    }
+    .hero .badge {
+      display: inline-block;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .hero h1 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: clamp(2rem, 5vw, 3.25rem);
+      font-weight: 400;
+      margin: 0 0 0.5rem;
+      line-height: 1.15;
+    }
+    .hero .sub {
+      font-size: clamp(0.95rem, 1.5vw, 1.1rem);
+      color: var(--text-muted);
+      margin: 0 0 1.5rem;
+      max-width: 42ch;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero .lead {
+      font-size: 1.1rem;
+      max-width: 52ch;
+      margin: 0 auto 1.5rem;
+      color: var(--text);
+    }
+    .hero .lead strong { color: var(--accent); }
+    .cta-hero {
+      display: inline-block;
+      background: var(--accent);
+      color: #0c0c0d;
+      font-weight: 600;
+      font-size: 1.05rem;
+      padding: 0.9rem 2rem;
+      border-radius: var(--radius);
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+    .cta-hero:hover { background: var(--accent-hover); }
+    .cta-hero:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    .cta-hero:active { transform: scale(0.98); }
+
+    /* Market value block */
+    .value-stack {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem 1.5rem;
+      padding: 1rem 1.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      margin: 1.5rem 0;
+      font-size: 0.95rem;
+    }
+    .value-stack .market { color: var(--text-muted); text-decoration: line-through; }
+    .value-stack .you-pay { font-weight: 700; font-size: 1.25rem; color: var(--accent); }
+    .value-stack .save { color: var(--urgency); font-weight: 700; }
+
+    /* Bento grid */
+    .bento {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: var(--space);
+      padding: clamp(1.5rem, 4vw, 3rem) 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: clamp(1.25rem, 2vw, 1.75rem);
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:focus-within { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+    .card h2 { font-size: 1.15rem; margin: 0 0 0.5rem; font-weight: 600; }
+    .card .price { font-size: 1.75rem; font-weight: 700; color: var(--accent); margin: 0.25rem 0 0.5rem; }
+    .card .meta { font-size: 0.85rem; color: var(--text-muted); margin-bottom: 0.75rem; }
+    .card ul { margin: 0; padding-left: 1.2rem; }
+    .card li { margin-bottom: 0.35rem; }
+    .card.big { grid-column: span 12; }
+    .card.medium { grid-column: span 12; }
+    @media (min-width: 640px) {
+      .card.medium { grid-column: span 6; }
+    }
+    @media (min-width: 900px) {
+      .card.big { grid-column: span 8; }
+      .card.medium { grid-column: span 4; }
+    }
+    .card.bundle { border-color: var(--accent); background: linear-gradient(135deg, var(--surface) 0%, #0f1a12 100%); }
+    .card.bundle .price { font-size: 2rem; }
+    .card.bundle .save { color: var(--urgency); font-weight: 600; font-size: 0.95rem; margin-top: 0.25rem; }
+
+    /* Table */
+    .table-wrap { overflow-x: auto; margin: 1rem 0; }
+    .pricing-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.9rem;
+    }
+    .pricing-table th, .pricing-table td { padding: 0.6rem 0.75rem; text-align: left; border-bottom: 1px solid var(--border); }
+    .pricing-table th { color: var(--text-muted); font-weight: 500; }
+    .pricing-table .total { font-weight: 700; color: var(--accent); }
+    .pricing-table tr.highlight { background: rgba(34, 197, 94, 0.08); }
+
+    /* Section */
+    section { padding: clamp(1.5rem, 4vw, 2.5rem) 0; }
+    section h2 {
+      font-family: 'Instrument Serif', Georgia, serif;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      font-weight: 400;
+      margin: 0 0 1rem;
+    }
+    .section-sub { color: var(--text-muted); margin: -0.5rem 0 1rem; font-size: 0.95rem; }
+
+    /* CTA block */
+    .cta-block {
+      text-align: center;
+      padding: clamp(2rem, 5vw, 3rem) 1rem;
+      background: var(--surface);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--border);
+      margin: 2rem 0;
+    }
+    .cta-block p { margin: 0 0 1rem; color: var(--text-muted); }
+    .cta-block .cta-hero { margin-top: 0.5rem; }
+
+    /* Footer */
+    footer {
+      padding: 2rem 1rem;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+    }
+    footer a { color: var(--accent); text-decoration: none; }
+    footer a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="urgency-bar" role="status" aria-live="polite">
+    <p><strong>This offer stands for the next 24 hours.</strong> Valid for the next 10 clients only.</p>
+    <div class="urgency-stack">
+      <div class="urgency-item">
+        <div class="timer" id="timer" role="timer" aria-label="Time remaining">
+          <div class="timer-block">
+            <span class="timer-num" id="th">00</span>
+            <span class="timer-label">Hours</span>
+          </div>
+          <span class="timer-colon">:</span>
+          <div class="timer-block">
+            <span class="timer-num" id="tm">00</span>
+            <span class="timer-label">Minutes</span>
+          </div>
+          <span class="timer-colon">:</span>
+          <div class="timer-block">
+            <span class="timer-num" id="ts">00</span>
+            <span class="timer-label">Seconds</span>
+          </div>
+        </div>
+      </div>
+      <div class="urgency-item slots-bar">
+        <span class="filled">10</span> filled · <span class="left" id="slots-left">10</span> left
+      </div>
+      <div class="urgency-item save">Save 70% now</div>
+    </div>
+  </div>
+
+  <header class="hero">
+    <div class="container">
+      <p class="badge">February 2026 · All prices CAD · HST not included</p>
+      <h1>Monthly Digital Services Agreement</h1>
+      <p class="sub">Flexible plans for small & medium businesses</p>
+      <p class="lead">Stop paying <strong>$5,000+ upfront</strong> for a website. One clean monthly amount — no surprises, no large upfront investment.</p>
+      <div class="value-stack">
+        <span class="market">Market value ~$4,500/mo</span>
+        <span>→</span>
+        <span class="you-pay">You pay $1,399/mo</span>
+      </div>
+      <a href="#contact" class="cta-hero" id="main-cta">Claim this offer — 24h left</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="container">
+      <h2>How it works</h2>
+      <p class="section-sub">All plans include: dedicated point of contact, monthly performance reporting, hosting & server management, domain registration (first year).</p>
+
+      <div class="bento">
+        <div class="card big">
+          <h2>Base plan — Website only</h2>
+          <p class="price">$349<span style="font-weight:400;font-size:1rem;color:var(--text-muted)">/month</span></p>
+          <p class="meta">24-month agreement · Website remains yours after completion</p>
+          <ul>
+            <li>Professional business website</li>
+            <li>Mobile-responsive & SEO-ready structure</li>
+            <li>Managed hosting & SSL certificate</li>
+            <li>Domain registration & DNS setup</li>
+            <li>Monthly maintenance & security updates</li>
+            <li>Contact forms & basic integrations</li>
+          </ul>
+          <p class="meta" style="margin-top:0.75rem">Setup fee $500 one-time — <strong style="color:var(--accent)">waived when adding any service below</strong></p>
+        </div>
+        <div class="card medium">
+          <h2>Add-on: SEO</h2>
+          <p class="price">+$400<span style="font-weight:400;font-size:0.9rem;color:var(--text-muted)">/mo</span></p>
+          <ul>
+            <li>On-page & off-page optimization</li>
+            <li>Page speed optimization</li>
+            <li>Google Business Profile</li>
+            <li>Technical SEO audits</li>
+            <li>Monthly check of traffic and keywords</li>
+          </ul>
+        </div>
+        <div class="card medium">
+          <h2>Add-on: Google & Meta Ads</h2>
+          <p class="price">+$500<span style="font-weight:400;font-size:0.9rem;color:var(--text-muted)">/mo</span></p>
+          <p class="meta">3-month minimum · Ad spend separate</p>
+          <ul>
+            <li>Campaign strategy & setup</li>
+            <li>Account creation & configuration</li>
+            <li>Ad copywriting & A/B testing</li>
+            <li>Conversion tracking</li>
+            <li>Monthly ROI check</li>
+          </ul>
+        </div>
+        <div class="card medium">
+          <h2>Add-on: Blog content</h2>
+          <p class="price">+$300<span style="font-weight:400;font-size:0.9rem;color:var(--text-muted)">/mo</span></p>
+          <ul>
+            <li>2 SEO-optimized posts per month</li>
+            <li>Your brand voice</li>
+            <li>Image sourcing & optimization</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2>What you get — milestones & deliverables</h2>
+      <p class="section-sub">Clear timeline. No surprises. You know exactly what happens and when.</p>
+      <div class="milestones">
+        <div class="milestone">
+          <div class="milestone-num">1</div>
+          <div>
+            <h3>Week 1 — Kickoff & discovery</h3>
+            <p class="when">Your side + ours</p>
+            <ul>
+              <li>Onboarding call · Brand & goals briefing</li>
+              <li>We send design proposals for your approval</li>
+              <li>You provide content, copy & photos (checklist sent)</li>
+              <li>Domain & hosting setup (if new)</li>
+            </ul>
+          </div>
+        </div>
+        <div class="milestone">
+          <div class="milestone-num">2</div>
+          <div>
+            <h3>Weeks 2–3 — Build, review & launch</h3>
+            <p class="when">Site delivered once content is in</p>
+            <ul>
+              <li>Website built with your approved design</li>
+              <li>Final review & revisions</li>
+              <li>Go-live · SSL & DNS</li>
+              <li>Handover docs & training</li>
+            </ul>
+          </div>
+        </div>
+        <div class="milestone">
+          <div class="milestone-num">3</div>
+          <div>
+            <h3>Ongoing</h3>
+            <p class="when">Month 2+ (if in your plan)</p>
+            <ul>
+              <li>Monthly maintenance & updates</li>
+              <li>SEO / Ads / Blog per your plan</li>
+              <li>Monthly report & check-in</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2>Monthly cost examples</h2>
+      <div class="table-wrap">
+        <table class="pricing-table" role="grid">
+          <thead>
+            <tr>
+              <th>Plan</th>
+              <th>Website</th>
+              <th>SEO</th>
+              <th>Ads</th>
+              <th>Blogs</th>
+              <th>Monthly total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Website only</td><td>✓</td><td>—</td><td>—</td><td>—</td><td class="total">$349/mo</td></tr>
+            <tr><td>Website + SEO</td><td>✓</td><td>✓</td><td>—</td><td>—</td><td class="total">$749/mo</td></tr>
+            <tr><td>Website + SEO + Ads</td><td>✓</td><td>✓</td><td>✓</td><td>—</td><td class="total">$1,249/mo</td></tr>
+            <tr><td>Full package (à la carte)</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td class="total">$1,549/mo</td></tr>
+            <tr class="highlight"><td>Best value bundle</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td class="total">$1,399/mo</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="card card bundle">
+        <h2>Best value — Full digital package</h2>
+        <p class="price">$1,399<span style="font-weight:400;font-size:1rem;color:var(--text-muted)">/month</span></p>
+        <p class="save">Market value ~$4,500/mo · You pay $1,399 · <strong>Save ~70%</strong></p>
+        <p class="meta">24-month agreement · One invoice, one point of contact</p>
+        <ul>
+          <li>Website design, hosting & maintenance</li>
+          <li>Monthly SEO optimization</li>
+          <li>Google/Meta Ads management (incl. account setup)</li>
+          <li>2 blog posts per month</li>
+        </ul>
+        <p class="meta" style="margin-top:1rem;font-weight:600;color:var(--accent)">Bonuses included with full package:</p>
+        <ul class="bonus-list">
+          <li>Domain & hosting FREE for full 24 months (no year‑2 renewal fee)</li>
+          <li>Free migration from existing site (if applicable)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="container">
+      <h2>What’s included vs. custom work</h2>
+      <p class="section-sub">Included in base: static/dynamic pages, blog, contact forms, Google Maps, image galleries, mobile-responsive design, SSL & GDPR. Custom development (e‑commerce, member areas, CRM, booking, APIs) quoted separately. For information contact us.</p>
+    </section>
+
+    <div class="container">
+      <div class="cta-block" id="contact">
+        <h2 style="margin-bottom:0.5rem">Get started today</h2>
+        <p>Valid for 30 days from issue date. Contact us to discuss which plan fits your business.</p>
+        <a href="mailto:contact@example.com?subject=Digital%20Services%20Proposal%20-%2024h%20offer" class="cta-hero">Claim this offer — 24h left</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="container">
+    <p>Plan is flexible for changes. Contact us.</p>
+  </footer>
+
+  <script>
+    (function() {
+      // Κοινό countdown: άλλαξε την ημερομηνία 13 ώρες από τη στιγμή που στέλνεις (π.χ. 2026-02-26T15:00)
+      var END_DATE = '2026-02-26T15:00:00';
+      var end = new Date(END_DATE).getTime();
+      if (end <= Date.now()) end = Date.now() + 13 * 60 * 60 * 1000;
+
+      function pad(n) { return (n < 10 ? '0' : '') + n; }
+
+      function tick() {
+        var now = Date.now();
+        if (now >= end) {
+          document.getElementById('th').textContent = '00';
+          document.getElementById('tm').textContent = '00';
+          document.getElementById('ts').textContent = '00';
+          var bar = document.querySelector('.urgency-bar p');
+          if (bar) bar.innerHTML = 'Offer period has ended. <a href="mailto:contact@example.com" style="color:var(--accent)">Contact us</a> for current pricing.';
+          document.getElementById('timer').setAttribute('aria-label', 'Offer expired');
+          return;
+        }
+        var left = Math.floor((end - now) / 1000);
+        var h = Math.floor(left / 3600);
+        var m = Math.floor((left % 3600) / 60);
+        var s = left % 60;
+        document.getElementById('th').textContent = pad(h);
+        document.getElementById('tm').textContent = pad(m);
+        document.getElementById('ts').textContent = pad(s);
+        document.getElementById('timer').setAttribute('aria-label', h + ' hours ' + m + ' minutes ' + s + ' seconds remaining');
+      }
+
+      tick();
+      setInterval(tick, 1000);
+    })();
+  </script>
+</body>
+</html>
